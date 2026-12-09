@@ -1,0 +1,5 @@
+segment,customers,customer_days,median_known_senders,median_sender_increase,p90_sender_increase,median_next_day_outflow_pct,p90_next_day_outflow_pct
+corporate,368,84625,2.0,0.667,2.533,34.36,371.40600000000006
+private_banking,135,24687,1.0,0.567,1.733,6.74,367.1680000000003
+retail,5231,187091,1.0,0.9,1.0,0.0,58.49
+small_business,1344,211691,1.0,0.667,1.8,0.0,195.86

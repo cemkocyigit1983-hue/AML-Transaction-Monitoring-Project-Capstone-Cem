@@ -1,0 +1,5 @@
+segment,active_customers,eligible_customers,eligible_pct_of_active
+corporate,689,383,55.6
+private_banking,193,142,73.6
+retail,7142,5501,77.0
+small_business,1655,1397,84.4
