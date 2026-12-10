@@ -2,7 +2,7 @@
 
 **Do unusual transfer patterns help Internal Audit choose which unalerted customers to review?** This Ironhack Data Analytics Track B capstone tests a review rule on a simulated bank. A team with capacity for 10 extra reviews must decide whether to use the ranking and whether expanding to 50 adds value.
 
-## Audit result
+## Audit conclusion
 
 Of 7,423 active customers with no recorded alert during the review period, 74 had at least one simulator-labelled suspicious transaction, including 33 with a mule-funnel transaction. The rule could score 7,078 customers. The shortlist and review dates were frozen before the simulator labels were checked.
 
@@ -11,7 +11,18 @@ Of 7,423 active customers with no recorded alert during the review period, 74 ha
 | 10 | 0 | 0.100 | 90.5% |
 | 50 | 0 | 0.498 | 60.5% |
 
-The additional 40 reviews yielded zero findings. I would hold off on using this rule to allocate review capacity. The chance of zero under random selection was high at both budgets. The evidence applies to this simulation and these cutoffs. [Full audit conclusion](docs/audit-conclusion.md) · [Benchmark by population and outcome](results/random_benchmark.csv)
+**Recommendation.** Hold off on adopting this ranking to allocate additional reviews or using it to expand the shortlist from 10 customers to 50. The extra 40 reviews found zero additional labelled customers. Among the customers the rule could score, 18 had a mule-funnel transaction on one of their two flagged dates. All 18 ranked below the top 50. [Review outcomes](results/review_outcomes.csv)
+
+Zero findings were also common under random selection. At a budget of 50, a random draw from the full audit population had a 60.5% chance of finding zero customers with a suspicious label. The observed result therefore gives little evidence about whether the ranking performs better or worse than random selection. [Random benchmark](results/random_benchmark.csv)
+
+**Audit follow-up.** Review a sample of the 74 unalerted customers with suspicious labels to understand which transaction patterns the monitoring rules covered and why those events generated no alert. If that review suggests a revised ranking, freeze it and test it on fresh data before recommending a pilot.
+
+### Limitations
+
+- **Sender identification.** Sender IDs were missing on 68,243 of 940,132 incoming transfers. Those transfers contributed to the amounts, but missing IDs can affect both the daily count of distinct senders and the customer's 30-day baseline.
+- **Timing and funding.** A customer can fund the next day's outflows from an existing balance. The ratio alone cannot establish that the incoming funds moved back out. A different time window or different indicator weights could change the shortlist.
+- **Coverage.** Of the 7,423 eligible customers, 345 had no qualifying day with both indicators and could never enter either shortlist.
+- **Scope of the finding.** The outcomes are simulator labels. The evidence supports a review-capacity decision for this dataset at 10 and 50 reviews. It leaves open whether individual customers warranted investigation or how the rule would perform at other budgets.
 
 ## How the ranking works
 
@@ -29,9 +40,10 @@ The additional 40 reviews yielded zero findings. I would hold off on using this 
 |---|---|
 | [notebooks](notebooks/) | Source preparation, population checks, segment analysis, ranking and evaluation |
 | [sql_scripts](sql_scripts/) | MySQL 8 schema, import scripts, population comparison and three analytical queries |
-| [database design](docs/database-design.md) | Entity–relationship model, diagram, primary keys and analytical table definitions |
+| [Entity–relationship model (ERM, PDF)](figures/ERM_AML.pdf) | Business entities and their relationships |
+| [Entity–relationship diagram (ERD, PDF)](figures/ERD_AML.pdf) | Database tables, keys and joins |
 | [results](results/) and [figures](figures/) | Aggregated outputs from the verified full-data run |
-| [audit conclusion](docs/audit-conclusion.md) | Review decision, limitations and proposed audit follow-up |
+| [Audit conclusion](#audit-conclusion) and [limitations](#limitations) | Review decision, supporting evidence and proposed follow-up |
 
 ## Reproduce the analysis
 
