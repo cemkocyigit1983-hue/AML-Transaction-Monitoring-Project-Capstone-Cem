@@ -1,0 +1,13 @@
+random_pool,pool_size,time_frame,outcome,labelled_customers,reviews,ranked_found,random_expected,random_zero_pct
+Full audit population,7423,period,suspicious,74,10,0,0.09969015222955678,90.46098968888197
+Full audit population,7423,period,suspicious,74,50,0,0.4984507611477839,60.49429516332848
+Full audit population,7423,period,mule,33,10,0,0.044456419237505054,95.63965737824212
+Full audit population,7423,period,mule,33,50,0,0.22228209618752526,79.97005862404039
+Customers with scores,7078,period,suspicious,71,10,0,0.10031082226617688,90.40398800619286
+Customers with scores,7078,period,suspicious,71,50,0,0.5015541113308845,60.29936736904726
+Customers with scores,7078,period,mule,32,10,0,0.04521051144391071,95.56706629363995
+Customers with scores,7078,period,mule,32,50,0,0.22605255721955356,79.66380759358283
+Customers with scores,7078,window,suspicious,18,10,0,0.025430912687199773,97.48423355156966
+Customers with scores,7078,window,suspicious,18,50,0,0.12715456343599887,88.00647009052706
+Customers with scores,7078,window,mule,18,10,0,0.025430912687199773,97.48423355156966
+Customers with scores,7078,window,mule,18,50,0,0.12715456343599887,88.00647009052706

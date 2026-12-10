@@ -1,0 +1,4 @@
+review_group,customers_reviewed,suspicious_in_period,suspicious_in_window,mule_in_period,mule_in_window
+Top 10,10,0,0,0,0
+Ranks 11–50,40,0,0,0,0
+Top 50,50,0,0,0,0
