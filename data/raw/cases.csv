@@ -1,0 +1,743 @@
+case_id,customer_id,opened_at,closed_at,alert_count,outcome,sar_filed,sar_filed_at,confirmed_typology,investigator,first_alert_id
+1,5137,2025-05-02 17:28:16,2025-05-19 12:14:15,1,sar_filed,True,2025-05-05 11:41:35,synthetic_identity,Ross Nowak,7
+2,2762,2025-05-05 09:28:46,2025-05-08 08:34:01,1,closed_no_action,False,,,Ashley Phillips,1
+3,2579,2025-05-05 09:55:09,2025-05-26 16:14:14,1,sar_filed,True,2025-05-12 08:37:10,synthetic_identity,Ashley Phillips,8
+4,42,2025-05-05 11:25:32,2025-05-08 09:48:57,1,closed_no_action,False,,,Sakura Lin,5
+5,4833,2025-05-05 14:58:10,2025-05-29 08:21:53,1,sar_filed,True,2025-05-07 13:02:43,synthetic_identity,Sakura Lin,15
+6,6496,2025-05-05 16:19:57,2025-05-12 11:30:02,1,closed_no_action,False,,,Ashley Phillips,19
+7,1935,2025-05-06 10:41:48,2025-05-26 16:38:47,1,sar_filed,True,2025-05-07 14:06:51,synthetic_identity,Ross Nowak,18
+8,6382,2025-06-02 12:11:39,2025-06-09 12:50:26,1,closed_no_action,False,,,Ashley Phillips,151
+9,6160,2025-06-02 14:53:02,2025-06-20 16:00:05,1,closed_no_action,False,,,Ashley Phillips,84
+10,5316,2025-06-09 14:42:58,2025-07-03 15:08:15,1,sar_filed,True,2025-06-16 13:05:10,account_takeover,Ashley Phillips,324
+11,6566,2025-06-09 17:22:39,2025-06-23 13:49:16,1,closed_no_action,False,,,Ashley Phillips,246
+12,3734,2025-06-10 12:55:44,2025-06-13 13:43:09,1,closed_no_action,False,,,Ashley Phillips,183
+13,1641,2025-06-10 14:17:09,2025-06-16 09:52:22,1,closed_no_action,False,,,Ashley Phillips,140
+14,2538,2025-06-10 14:42:58,2025-06-16 11:37:34,1,closed_no_action,False,,,Sakura Lin,194
+15,1557,2025-06-11 11:45:41,2025-06-19 16:59:12,1,closed_no_action,False,,,Ashley Phillips,252
+16,4702,2025-06-12 09:04:12,2025-06-16 11:09:50,1,closed_no_action,False,,,Ross Nowak,117
+17,5801,2025-06-12 13:42:14,2025-07-07 13:33:07,1,sar_filed,True,2025-06-16 14:21:00,structuring,Sakura Lin,265
+18,701,2025-06-12 16:09:36,2025-06-16 11:41:11,1,closed_no_action,False,,,Sakura Lin,213
+19,5000,2025-06-12 17:04:23,2025-06-20 11:29:10,1,closed_no_action,False,,,Sakura Lin,288
+20,919,2025-06-13 13:04:57,2025-06-18 11:09:49,1,closed_no_action,False,,,Ross Nowak,74
+21,2850,2025-06-13 14:34:41,2025-06-16 16:02:06,1,closed_no_action,False,,,Ross Nowak,145
+22,3057,2025-06-13 15:03:43,2025-07-10 11:11:57,1,closed_no_action,False,,,Ashley Phillips,128
+23,2589,2025-06-13 15:52:16,2025-06-19 12:40:08,1,closed_no_action,False,,,Ashley Phillips,131
+24,3307,2025-06-13 16:23:28,2025-07-07 11:52:33,1,sar_filed,True,2025-06-16 14:42:50,,Ashley Phillips,170
+25,4612,2025-06-13 17:01:23,2025-06-19 15:06:48,1,closed_no_action,False,,,Ashley Phillips,87
+26,1359,2025-06-16 14:48:58,2025-06-23 17:23:42,1,closed_no_action,False,,,Ashley Phillips,57
+27,2340,2025-06-17 16:54:12,2025-06-30 08:47:30,1,closed_no_action,False,,,Ashley Phillips,311
+28,5442,2025-06-19 17:41:11,2025-06-26 09:42:12,1,closed_no_action,False,,,Sakura Lin,340
+29,3372,2025-06-25 08:03:23,2025-07-07 09:08:51,1,closed_no_action,False,,,Ashley Phillips,349
+30,2689,2025-06-30 16:37:04,2025-07-17 09:16:00,1,escalated_no_sar,False,,,Ashley Phillips,355
+31,2491,2025-07-02 08:21:19,2025-07-14 17:01:39,1,closed_no_action,False,,,Ashley Phillips,368
+32,3818,2025-07-02 14:02:33,2025-07-07 14:36:36,1,closed_no_action,False,,,Sakura Lin,514
+33,550,2025-07-02 16:21:51,2025-07-24 14:01:29,1,sar_filed,True,2025-07-04 12:35:29,,Ross Nowak,580
+34,1950,2025-07-04 09:40:33,2025-07-08 17:55:13,1,closed_no_action,False,,,Ashley Phillips,417
+35,4684,2025-07-04 14:08:51,2025-07-23 13:46:14,1,closed_no_action,False,,,Ashley Phillips,480
+36,6948,2025-07-07 17:46:53,2025-07-14 13:04:03,1,closed_no_action,False,,,Sakura Lin,410
+37,4558,2025-07-08 13:46:12,2025-07-14 11:48:15,1,closed_no_action,False,,,Ashley Phillips,463
+38,5801,2025-07-08 14:22:11,2025-07-28 15:05:32,1,covered_by_earlier_sar,False,,,Ashley Phillips,369
+39,3799,2025-07-09 14:47:59,2025-07-14 15:55:39,1,closed_no_action,False,,,Sakura Lin,356
+40,6847,2025-07-10 13:04:57,2025-07-28 11:06:08,1,closed_no_action,False,,,Ashley Phillips,622
+41,6888,2025-07-10 14:29:43,2025-07-25 15:41:19,1,closed_no_action,False,,,Ashley Phillips,515
+42,2813,2025-07-10 16:24:44,2025-07-22 16:45:55,1,closed_no_action,False,,,Sakura Lin,391
+43,5660,2025-07-11 14:06:09,2025-07-14 17:29:56,1,closed_no_action,False,,,Ashley Phillips,441
+44,169,2025-07-14 08:57:20,2025-08-04 12:05:31,1,sar_filed,True,2025-07-21 11:04:59,structuring,Ashley Phillips,383
+45,359,2025-07-14 09:44:51,2025-08-04 11:20:03,1,sar_filed,True,2025-07-21 13:14:29,account_takeover,Ashley Phillips,651
+46,1432,2025-07-14 11:40:44,2025-07-30 09:09:25,1,sar_filed,True,2025-07-15 12:25:45,,Sakura Lin,419
+47,892,2025-07-14 14:16:22,2025-07-21 16:50:02,1,closed_no_action,False,,,Ross Nowak,549
+48,2397,2025-07-14 15:16:23,2025-08-06 17:23:57,1,sar_filed,True,2025-07-18 16:23:13,funnel_account,Sakura Lin,482
+49,6591,2025-07-15 16:14:42,2025-08-05 15:36:43,1,sar_filed,True,2025-07-21 12:41:49,mule_funnel,Sakura Lin,522
+50,5226,2025-07-16 14:24:51,2025-07-22 10:57:38,1,closed_no_action,False,,,Ross Nowak,642
+51,4995,2025-07-28 08:07:08,2025-08-19 13:00:08,1,sar_filed,True,2025-07-29 13:07:37,account_takeover,Ashley Phillips,684
+52,7247,2025-07-28 14:39:51,2025-08-18 09:09:52,2,sar_filed,True,2025-07-29 13:46:32,layering,Ross Nowak,678
+53,278,2025-07-29 17:52:20,2025-08-18 15:30:10,1,closed_no_action,False,,,Sakura Lin,691
+54,612,2025-08-01 10:53:33,2025-08-05 14:51:16,1,closed_no_action,False,,,Sakura Lin,728
+55,6586,2025-08-01 15:54:19,2025-08-06 13:55:40,1,closed_no_action,False,,,Sakura Lin,745
+56,2382,2025-08-04 10:48:42,2025-08-25 14:09:29,1,closed_no_action,False,,,Ross Nowak,968
+57,6083,2025-08-04 12:29:07,2025-08-11 11:08:24,1,closed_no_action,False,,,Sakura Lin,957
+58,1239,2025-08-04 13:10:13,2025-08-11 13:58:38,1,closed_no_action,False,,,Ashley Phillips,752
+59,6634,2025-08-04 14:19:16,2025-08-12 10:08:54,1,closed_no_action,False,,,Ashley Phillips,969
+60,554,2025-08-04 15:06:51,2025-08-11 13:57:40,1,closed_no_action,False,,,Ashley Phillips,781
+61,4176,2025-08-04 17:20:41,2025-08-14 11:04:40,1,closed_no_action,False,,,Sakura Lin,963
+62,5801,2025-08-05 10:00:47,2025-08-27 12:06:05,1,covered_by_earlier_sar,False,,,Ashley Phillips,845
+63,2174,2025-08-05 12:16:08,2025-08-11 11:25:37,1,closed_no_action,False,,,Ashley Phillips,881
+64,2813,2025-08-05 14:06:35,2025-08-22 12:40:11,1,sar_filed,True,2025-08-08 09:32:07,,Ashley Phillips,695
+65,3931,2025-08-05 17:18:06,2025-08-12 10:32:44,1,closed_no_action,False,,,Ross Nowak,848
+66,861,2025-08-06 11:38:29,2025-08-11 11:48:45,1,closed_no_action,False,,,Ross Nowak,758
+67,5581,2025-08-06 12:58:02,2025-08-13 16:21:30,1,closed_no_action,False,,,Ross Nowak,750
+68,3239,2025-08-07 11:03:24,2025-08-25 17:54:26,1,closed_no_action,False,,,Sakura Lin,899
+69,4240,2025-08-07 13:00:35,2025-08-11 15:35:02,1,closed_no_action,False,,,Ross Nowak,823
+70,4248,2025-08-07 17:03:26,2025-08-14 16:15:01,1,closed_no_action,False,,,Sakura Lin,896
+71,5660,2025-08-08 11:02:40,2025-08-11 13:51:18,1,closed_no_action,False,,,Sakura Lin,743
+72,3855,2025-08-08 13:59:27,2025-08-12 08:26:43,1,closed_no_action,False,,,Ashley Phillips,879
+73,6382,2025-08-08 17:09:46,2025-08-19 14:34:15,1,closed_no_action,False,,,Ashley Phillips,874
+74,2039,2025-08-11 14:28:57,2025-08-18 10:28:07,1,closed_no_action,False,,,Ashley Phillips,977
+75,20,2025-08-11 17:15:50,2025-08-18 14:41:21,1,closed_no_action,False,,,Sakura Lin,889
+76,1610,2025-08-12 14:48:07,2025-08-27 09:43:06,1,closed_no_action,False,,,Sakura Lin,913
+77,4437,2025-08-13 08:08:20,2025-08-21 17:03:27,1,closed_no_action,False,,,Sakura Lin,991
+78,5646,2025-08-13 16:12:00,2025-09-08 12:26:36,1,sar_filed,True,2025-08-14 17:53:54,layering,Sakura Lin,835
+79,42,2025-08-14 09:19:04,2025-08-25 17:35:07,1,closed_no_action,False,,,Sakura Lin,698
+80,7072,2025-08-14 09:41:21,2025-08-18 13:19:29,1,closed_no_action,False,,,Sakura Lin,955
+81,664,2025-08-14 11:25:23,2025-08-18 12:01:18,1,closed_no_action,False,,,Ashley Phillips,716
+82,6591,2025-08-15 16:52:15,2025-09-29 15:13:21,1,covered_by_earlier_sar,False,,,Ross Nowak,719
+83,6543,2025-08-18 11:16:11,2025-09-19 09:03:53,2,sar_filed,True,2025-08-19 14:22:19,structuring,Ross Nowak,1005
+84,7432,2025-08-18 13:39:53,2025-08-25 11:14:48,1,closed_no_action,False,,,Sakura Lin,1023
+85,3058,2025-08-18 14:23:41,2025-09-15 17:37:31,1,sar_filed,True,2025-08-19 09:57:31,trade_based,Ashley Phillips,1003
+86,4748,2025-08-18 15:11:46,2025-09-10 09:55:26,1,sar_filed,True,2025-08-25 11:19:03,layering,Ross Nowak,1019
+87,3877,2025-08-18 15:45:18,2025-08-25 15:56:31,1,closed_no_action,False,,,Ashley Phillips,1009
+88,6016,2025-08-19 08:03:15,2025-09-11 10:17:05,1,sar_filed,True,2025-08-28 14:40:30,layering,Sakura Lin,1014
+89,3031,2025-08-19 12:53:13,2025-08-22 17:14:54,1,closed_no_action,False,,,Ross Nowak,1011
+90,3366,2025-08-20 14:54:22,2025-09-01 10:24:41,1,closed_no_action,False,,,Ross Nowak,1031
+91,2077,2025-08-21 13:18:25,2025-08-28 15:08:23,1,closed_no_action,False,,,Ross Nowak,1028
+92,3505,2025-09-02 10:07:09,2025-09-29 17:52:45,1,escalated_no_sar,False,,,Sakura Lin,1092
+93,335,2025-09-02 12:46:58,2025-09-09 10:30:38,1,closed_no_action,False,,,Ashley Phillips,1068
+94,1461,2025-09-03 12:53:12,2025-09-24 15:39:12,1,closed_no_action,False,,,Ross Nowak,1141
+95,7492,2025-09-03 15:31:43,2025-09-16 08:39:51,1,closed_no_action,False,,,Ashley Phillips,1149
+96,5115,2025-09-08 17:32:02,2025-09-15 13:13:49,1,closed_no_action,False,,,Ashley Phillips,1223
+97,3876,2025-09-09 08:29:09,2025-09-19 14:21:10,1,closed_no_action,False,,,Ashley Phillips,1298
+98,5372,2025-09-09 14:04:33,2025-09-17 12:53:57,1,closed_no_action,False,,,Sakura Lin,1318
+99,3717,2025-09-10 11:40:25,2025-10-02 12:01:02,1,sar_filed,True,2025-09-18 15:37:54,mule_funnel,Sakura Lin,1217
+100,4315,2025-09-10 17:30:04,2025-09-15 13:48:16,1,closed_no_action,False,,,Ashley Phillips,1258
+101,2395,2025-09-10 17:50:47,2025-10-13 17:21:21,1,sar_filed,True,2025-09-18 09:57:36,cash_commingling,Sakura Lin,1140
+102,6245,2025-09-11 13:03:07,2025-09-19 13:43:42,1,closed_no_action,False,,,Sakura Lin,1218
+103,1826,2025-09-11 14:07:30,2025-09-22 08:49:01,1,closed_no_action,False,,,Ashley Phillips,1148
+104,3799,2025-09-11 15:18:27,2025-09-18 11:09:24,1,closed_no_action,False,,,Sakura Lin,1070
+105,4668,2025-09-11 17:44:12,2025-10-27 12:02:13,2,sar_filed,True,2025-09-15 10:41:55,cash_commingling,Ashley Phillips,1195
+106,4836,2025-09-12 13:18:38,2025-10-17 12:06:07,1,sar_filed,True,2025-09-15 09:44:19,,Sakura Lin,1246
+107,2986,2025-09-15 08:59:16,2025-10-13 11:46:52,2,sar_filed,True,2025-09-24 11:23:48,card_testing,Ashley Phillips,1421
+108,1032,2025-09-15 09:37:12,2025-10-16 13:25:16,1,sar_filed,True,2025-09-23 12:11:22,card_testing,Sakura Lin,1420
+109,4216,2025-09-15 10:18:30,2025-10-09 11:29:14,1,sar_filed,True,2025-09-19 11:52:58,card_testing,Ross Nowak,1418
+110,1818,2025-09-15 11:29:20,2025-09-18 16:25:48,1,closed_no_action,False,,,Ashley Phillips,1363
+111,5424,2025-09-15 11:39:29,2025-09-29 12:39:48,1,closed_no_action,False,,,Ross Nowak,1196
+112,2833,2025-09-15 11:58:05,2025-09-29 09:09:20,1,closed_no_action,False,,,Ross Nowak,1422
+113,4531,2025-09-15 12:33:37,2025-09-18 11:58:20,1,closed_no_action,False,,,Sakura Lin,1122
+114,2801,2025-09-15 14:10:51,2025-10-03 16:44:13,1,sar_filed,True,2025-09-19 15:17:29,card_testing,Ross Nowak,1417
+115,3902,2025-09-15 15:27:16,2025-09-26 14:42:08,1,closed_no_action,False,,,Sakura Lin,1136
+116,1503,2025-09-16 08:05:56,2025-10-14 08:13:11,1,sar_filed,True,2025-09-23 09:48:20,pep_flows,Ashley Phillips,1303
+117,2759,2025-09-16 14:44:55,2025-09-19 17:59:04,1,closed_no_action,False,,,Ross Nowak,1315
+118,5329,2025-09-17 11:06:47,2025-10-02 17:40:04,1,closed_no_action,False,,,Ashley Phillips,1388
+119,128,2025-09-17 12:40:58,2025-09-29 13:09:43,1,closed_no_action,False,,,Ross Nowak,1143
+120,447,2025-09-17 14:23:29,2025-09-22 11:39:57,1,closed_no_action,False,,,Ashley Phillips,1277
+121,3166,2025-09-17 15:38:04,2025-09-26 13:24:00,1,closed_no_action,False,,,Sakura Lin,1055
+122,7502,2025-09-18 13:49:23,2025-10-15 08:42:26,1,sar_filed,True,2025-09-22 15:02:05,synthetic_identity,Ashley Phillips,1397
+123,6016,2025-09-18 14:13:20,2025-10-27 10:55:20,1,covered_by_earlier_sar,False,,,Ross Nowak,1206
+124,355,2025-09-19 10:00:07,2025-10-08 11:27:39,1,sar_filed,True,2025-09-25 12:24:39,,Ross Nowak,1410
+125,3058,2025-09-19 12:09:15,2025-10-16 13:56:53,2,covered_by_earlier_sar,False,,,Ashley Phillips,1395
+126,567,2025-09-22 14:45:52,2025-09-29 08:03:37,1,closed_no_action,False,,,Sakura Lin,1431
+127,2828,2025-09-22 18:27:36,2025-10-02 12:31:11,1,closed_no_action,False,,,Ashley Phillips,1426
+128,5683,2025-10-01 09:31:44,2025-10-09 15:11:10,1,closed_no_action,False,,,Ashley Phillips,1476
+129,3307,2025-10-01 18:22:45,2025-10-14 08:44:24,1,closed_no_action,False,,,Ashley Phillips,1739
+130,4621,2025-10-02 13:02:42,2025-10-08 12:29:07,1,closed_no_action,False,,,Sakura Lin,1512
+131,3654,2025-10-02 15:10:50,2025-10-10 10:59:32,1,closed_no_action,False,,,Ross Nowak,1669
+132,7329,2025-10-03 10:50:48,2025-10-07 15:56:27,1,closed_no_action,False,,,Ross Nowak,1643
+133,4238,2025-10-06 08:25:36,2025-10-16 10:10:22,1,closed_no_action,False,,,Ashley Phillips,1597
+134,737,2025-10-07 13:21:35,2025-11-03 11:16:49,1,escalated_no_sar,False,,,Sakura Lin,1641
+135,163,2025-10-08 12:04:54,2025-10-23 10:50:06,1,closed_no_action,False,,,Sakura Lin,1566
+136,3291,2025-10-08 12:29:45,2025-10-13 17:20:37,1,closed_no_action,False,,,Ashley Phillips,1697
+137,2828,2025-10-08 12:31:51,2025-10-31 14:42:01,1,sar_filed,True,2025-10-13 17:33:43,structuring,Ross Nowak,1489
+138,5069,2025-10-08 14:06:00,2025-10-13 12:58:48,1,closed_no_action,False,,,Ashley Phillips,1534
+139,3798,2025-10-09 09:59:19,2025-10-17 09:57:28,1,closed_no_action,False,,,Ross Nowak,1496
+140,2461,2025-10-09 11:49:04,2025-10-17 11:51:14,1,closed_no_action,False,,,Ross Nowak,1604
+141,5119,2025-10-10 09:10:28,2025-10-17 10:39:12,1,closed_no_action,False,,,Sakura Lin,1585
+142,6960,2025-10-10 13:40:15,2025-10-16 15:59:14,1,closed_no_action,False,,,Ashley Phillips,1713
+143,2641,2025-10-13 13:41:37,2025-10-22 17:26:19,1,closed_no_action,False,,,Ashley Phillips,1562
+144,5240,2025-10-14 11:40:39,2025-10-20 17:24:39,1,closed_no_action,False,,,Ashley Phillips,1474
+145,2395,2025-10-14 15:36:40,2025-10-21 12:54:41,1,closed_no_action,False,,,Ashley Phillips,1586
+146,2119,2025-10-14 16:02:12,2025-11-12 09:00:33,2,sar_filed,True,2025-10-20 17:38:40,cash_commingling,Ross Nowak,1657
+147,664,2025-10-15 10:41:56,2025-10-20 14:13:12,1,closed_no_action,False,,,Ashley Phillips,1701
+148,3450,2025-10-15 12:26:53,2025-10-23 17:40:25,1,closed_no_action,False,,,Sakura Lin,1516
+149,3518,2025-10-15 12:43:06,2025-10-23 13:07:33,1,closed_no_action,False,,,Ashley Phillips,1526
+150,1920,2025-10-16 09:20:59,2025-11-05 13:14:56,1,closed_no_action,False,,,Sakura Lin,1670
+151,1062,2025-10-16 14:10:46,2025-11-10 14:34:56,1,sar_filed,True,2025-10-20 10:59:28,round_tripping,Ashley Phillips,1757
+152,1175,2025-10-17 16:48:08,2025-10-24 17:52:18,1,closed_no_action,False,,,Ashley Phillips,1783
+153,1691,2025-10-20 10:25:49,2025-11-18 13:33:11,1,sar_filed,True,2025-10-27 14:06:05,account_takeover,Sakura Lin,1791
+154,4383,2025-10-20 12:05:06,2025-10-28 17:56:10,1,closed_no_action,False,,,Ross Nowak,1785
+155,4253,2025-10-22 15:44:27,2025-10-30 10:03:29,1,closed_no_action,False,,,Ross Nowak,1798
+156,6875,2025-10-30 12:13:38,2025-11-03 14:19:09,1,closed_no_action,False,,,Ashley Phillips,1840
+157,3450,2025-11-04 12:28:19,2025-11-10 17:31:15,1,closed_no_action,False,,,Ashley Phillips,1862
+158,2004,2025-11-04 14:07:46,2025-11-10 10:36:11,1,closed_no_action,False,,,Ross Nowak,2226
+159,6314,2025-11-05 15:52:30,2025-11-17 14:59:08,1,closed_no_action,False,,,Ashley Phillips,1913
+160,4604,2025-11-06 09:30:25,2025-11-19 12:00:54,1,closed_no_action,False,,,Ashley Phillips,2137
+161,6524,2025-11-06 14:36:51,2025-11-17 13:36:35,1,closed_no_action,False,,,Ashley Phillips,1895
+162,5739,2025-11-07 08:36:52,2025-11-13 16:03:50,1,closed_no_action,False,,,Sakura Lin,1885
+163,252,2025-11-07 11:19:17,2025-11-11 13:21:19,1,closed_no_action,False,,,Sakura Lin,1826
+164,4702,2025-11-10 13:41:22,2025-11-17 10:09:53,1,closed_no_action,False,,,Ashley Phillips,2092
+165,4364,2025-11-10 13:47:00,2025-11-17 09:24:37,1,closed_no_action,False,,,Ross Nowak,1853
+166,1558,2025-11-10 17:56:41,2025-12-08 17:49:12,2,sar_filed,True,2025-11-14 13:25:19,mule_funnel,Ashley Phillips,2075
+167,1962,2025-11-11 09:05:52,2025-11-14 08:52:27,1,closed_no_action,False,,,Sakura Lin,2200
+168,5801,2025-11-11 10:23:15,2025-11-27 14:54:22,1,sar_filed,True,2025-11-17 11:49:58,structuring,Ross Nowak,2106
+169,6272,2025-11-11 12:43:34,2025-11-19 17:49:30,1,closed_no_action,False,,,Ross Nowak,2084
+170,652,2025-11-11 15:21:23,2025-12-01 16:53:49,1,closed_no_action,False,,,Sakura Lin,2008
+171,42,2025-11-11 16:19:30,2025-12-15 13:31:13,1,sar_filed,True,2025-11-12 08:09:23,synthetic_identity,Ross Nowak,2050
+172,5531,2025-11-12 10:00:17,2025-11-18 09:55:27,1,closed_no_action,False,,,Sakura Lin,2085
+173,6871,2025-11-12 11:46:08,2026-01-09 08:52:10,1,sar_filed,True,2025-11-14 17:22:28,,Sakura Lin,1827
+174,460,2025-11-12 14:35:03,2025-11-19 13:29:44,1,closed_no_action,False,,,Ashley Phillips,1968
+175,1329,2025-11-12 14:59:44,2025-11-24 13:52:08,1,closed_no_action,False,,,Ross Nowak,2243
+176,152,2025-11-12 15:10:01,2025-11-24 11:08:28,1,closed_no_action,False,,,Sakura Lin,1883
+177,2395,2025-11-12 15:20:57,2025-12-01 14:48:11,1,covered_by_earlier_sar,False,,,Sakura Lin,1882
+178,4664,2025-11-13 15:46:48,2025-11-18 12:51:58,1,closed_no_action,False,,,Sakura Lin,2150
+179,6847,2025-11-17 11:15:43,2025-11-25 12:43:23,1,closed_no_action,False,,,Ross Nowak,2197
+180,7108,2025-11-17 13:01:33,2025-11-28 10:32:14,1,closed_no_action,False,,,Sakura Lin,1894
+181,779,2025-11-17 15:09:26,2025-11-28 13:39:09,1,closed_no_action,False,,,Ross Nowak,2122
+182,7057,2025-11-17 15:55:50,2025-12-16 13:35:36,1,sar_filed,True,2025-11-21 14:15:51,structuring,Ashley Phillips,2037
+183,563,2025-11-17 16:05:12,2025-12-01 14:35:50,1,closed_no_action,False,,,Sakura Lin,1983
+184,4668,2025-11-18 09:22:23,2025-12-04 14:17:34,1,covered_by_earlier_sar,False,,,Ross Nowak,2049
+185,2182,2025-11-18 16:10:33,2025-11-27 09:10:52,1,closed_no_action,False,,,Ross Nowak,1931
+186,7368,2025-11-19 09:15:13,2025-12-17 11:01:55,1,sar_filed,True,2025-11-24 14:51:18,layering,Ashley Phillips,1841
+187,968,2025-11-19 10:49:22,2025-11-28 12:57:17,1,closed_no_action,False,,,Ross Nowak,1834
+188,5062,2025-11-19 12:18:35,2025-12-22 12:54:08,1,sar_filed,True,2025-11-25 11:09:31,,Sakura Lin,2046
+189,2622,2025-11-19 13:26:33,2025-11-21 12:49:00,1,closed_no_action,False,,,Ashley Phillips,1872
+190,6634,2025-11-19 15:15:35,2025-12-04 12:10:52,1,closed_no_action,False,,,Ross Nowak,1833
+191,1062,2025-11-20 13:28:44,2025-12-04 13:57:14,1,covered_by_earlier_sar,False,,,Ross Nowak,2066
+192,6748,2025-11-21 12:16:01,2025-12-01 17:57:46,1,closed_no_action,False,,,Ross Nowak,1816
+193,5511,2025-11-21 15:35:11,2025-11-27 11:18:02,1,closed_no_action,False,,,Sakura Lin,1899
+194,2119,2025-11-24 14:04:46,2025-12-19 14:59:06,2,covered_by_earlier_sar,False,,,Ashley Phillips,2238
+195,2943,2025-11-24 15:47:45,2025-12-04 15:59:53,1,closed_no_action,False,,,Ross Nowak,2252
+196,4341,2025-11-25 10:09:44,2025-12-15 17:10:16,2,sar_filed,True,2025-12-01 17:40:21,layering,Sakura Lin,2275
+197,7922,2025-11-25 14:46:22,2025-12-12 16:20:43,1,closed_no_action,False,,,Ross Nowak,2267
+198,1503,2025-11-25 16:17:10,2026-01-21 12:07:01,2,covered_by_earlier_sar,False,,,Sakura Lin,2276
+199,3136,2025-11-26 08:29:46,2026-01-05 12:50:29,1,sar_filed,True,2025-12-04 14:22:57,layering,Ashley Phillips,2274
+200,3590,2025-11-26 10:49:15,2025-12-01 12:28:09,1,closed_no_action,False,,,Ross Nowak,2273
+201,2014,2025-11-26 18:24:09,2025-12-22 13:37:57,1,sar_filed,True,2025-12-04 12:43:17,layering,Ross Nowak,2285
+202,7049,2025-11-27 09:42:23,2025-12-12 11:44:24,1,sar_filed,True,2025-11-28 09:43:30,account_takeover,Sakura Lin,2302
+203,2261,2025-11-27 11:48:34,2025-12-16 10:28:29,2,sar_filed,True,2025-12-01 15:30:47,layering,Sakura Lin,2286
+204,5868,2025-11-27 13:19:58,2025-12-08 09:51:35,1,closed_no_action,False,,,Ashley Phillips,2287
+205,7998,2025-11-27 15:41:52,2025-12-12 14:53:50,2,sar_filed,True,2025-12-01 15:33:36,layering,Sakura Lin,2290
+206,1823,2025-11-28 17:03:21,2025-12-01 15:34:36,1,closed_no_action,False,,,Sakura Lin,2289
+207,5556,2025-12-01 15:46:56,2025-12-19 14:00:42,1,closed_no_action,False,,,Ashley Phillips,2306
+208,662,2025-12-04 08:15:06,2025-12-12 16:31:29,1,closed_no_action,False,,,Ross Nowak,2495
+209,5420,2025-12-04 13:26:55,2025-12-08 13:32:58,1,closed_no_action,False,,,Sakura Lin,2513
+210,3465,2025-12-04 15:16:34,2025-12-29 11:54:27,1,sar_filed,True,2025-12-08 16:55:08,account_takeover,Sakura Lin,2449
+211,159,2025-12-04 15:50:09,2025-12-10 15:32:33,1,closed_no_action,False,,,Ross Nowak,2508
+212,4049,2025-12-04 17:38:33,2025-12-08 10:25:54,1,closed_no_action,False,,,Sakura Lin,2383
+213,6172,2025-12-05 08:22:47,2025-12-15 10:20:19,1,closed_no_action,False,,,Ross Nowak,2448
+214,6951,2025-12-05 16:03:15,2025-12-11 13:06:32,1,closed_no_action,False,,,Ashley Phillips,2507
+215,332,2025-12-08 12:33:23,2025-12-29 14:04:54,1,sar_filed,True,2025-12-15 09:17:02,,Sakura Lin,2417
+216,6322,2025-12-08 14:35:21,2025-12-22 09:25:15,1,sar_filed,True,2025-12-15 13:23:01,round_tripping,Sakura Lin,2343
+217,1962,2025-12-08 16:50:30,2026-01-05 16:02:26,1,sar_filed,True,2025-12-15 09:58:27,account_takeover,Sakura Lin,2587
+218,3058,2025-12-09 08:33:37,2026-01-19 10:22:32,1,sar_filed,True,2025-12-10 14:14:16,trade_based,Ashley Phillips,2341
+219,945,2025-12-09 09:08:08,2025-12-31 09:19:49,1,closed_no_action,False,,,Ashley Phillips,2359
+220,4187,2025-12-09 10:25:12,2026-01-06 16:01:06,1,closed_no_action,False,,,Ashley Phillips,2547
+221,3590,2025-12-09 14:31:43,2025-12-29 09:08:38,1,sar_filed,True,2025-12-11 09:11:39,funnel_account,Ashley Phillips,2551
+222,4577,2025-12-09 16:44:54,2025-12-15 16:40:43,1,closed_no_action,False,,,Sakura Lin,2486
+223,3904,2025-12-10 11:28:38,2025-12-23 14:30:13,1,closed_no_action,False,,,Sakura Lin,2569
+224,5511,2025-12-10 13:38:56,2025-12-24 16:54:00,1,closed_no_action,False,,,Sakura Lin,2511
+225,1823,2025-12-10 16:56:02,2026-01-05 08:35:12,1,sar_filed,True,2025-12-15 16:19:09,layering,Ross Nowak,2324
+226,3201,2025-12-11 14:06:39,2025-12-22 17:48:54,1,closed_no_action,False,,,Sakura Lin,2381
+227,205,2025-12-12 14:52:36,2025-12-24 09:41:15,1,escalated_no_sar,False,,,Ashley Phillips,2415
+228,1239,2025-12-12 15:00:34,2025-12-25 08:41:08,1,closed_no_action,False,,,Ashley Phillips,2542
+229,1062,2025-12-12 15:57:08,2026-01-30 16:11:49,1,covered_by_earlier_sar,False,,,Ross Nowak,2342
+230,2813,2025-12-12 17:39:07,2026-01-12 15:08:55,1,closed_no_action,False,,,Ross Nowak,2491
+231,5801,2025-12-12 17:53:53,2025-12-22 08:09:41,1,closed_no_action,False,,,Sakura Lin,2565
+232,1901,2025-12-15 14:07:02,2025-12-17 09:07:07,1,closed_no_action,False,,,Ashley Phillips,2333
+233,174,2025-12-15 14:24:21,2025-12-23 16:04:22,1,closed_no_action,False,,,Ross Nowak,2468
+234,5588,2025-12-15 15:03:06,2025-12-29 12:39:57,1,escalated_no_sar,False,,,Ashley Phillips,2606
+235,1950,2025-12-16 08:25:32,2025-12-19 17:43:19,1,closed_no_action,False,,,Ashley Phillips,2533
+236,5660,2025-12-16 14:22:44,2025-12-22 17:25:31,1,closed_no_action,False,,,Ashley Phillips,2425
+237,5699,2025-12-16 14:27:13,2025-12-19 17:54:19,1,closed_no_action,False,,,Ross Nowak,2455
+238,2261,2025-12-17 08:42:58,2025-12-22 16:00:10,1,closed_no_action,False,,,Ashley Phillips,2421
+239,1655,2025-12-17 10:06:23,2025-12-31 10:59:12,1,sar_filed,True,2025-12-22 16:35:26,round_tripping,Ashley Phillips,2581
+240,4437,2025-12-17 11:47:13,2025-12-25 11:50:50,1,closed_no_action,False,,,Ashley Phillips,2327
+241,8055,2025-12-17 13:39:56,2025-12-26 14:59:34,1,sar_filed,True,2025-12-22 17:53:19,synthetic_identity,Ashley Phillips,2586
+242,5732,2025-12-17 16:33:44,2025-12-23 11:06:19,1,closed_no_action,False,,,Sakura Lin,2370
+243,4228,2025-12-18 09:04:18,2026-01-27 12:31:22,2,sar_filed,True,2025-12-22 10:36:01,pep_flows,Ashley Phillips,2601
+244,369,2025-12-19 14:36:01,2026-01-12 13:10:52,1,sar_filed,True,2025-12-22 13:11:37,,Sakura Lin,2615
+245,6192,2025-12-19 17:36:40,2025-12-25 12:52:17,1,closed_no_action,False,,,Ashley Phillips,2622
+246,23,2025-12-22 09:08:41,2026-01-27 08:55:21,1,sar_filed,True,2025-12-23 15:39:40,layering,Ashley Phillips,2619
+247,37,2025-12-24 13:28:14,2026-01-14 17:36:00,1,closed_no_action,False,,,Ashley Phillips,2625
+248,4426,2025-12-30 10:44:49,2026-01-14 10:08:09,1,closed_no_action,False,,,Ross Nowak,2665
+249,3590,2025-12-30 15:31:28,2026-01-20 13:31:38,2,covered_by_earlier_sar,False,,,Ross Nowak,2658
+250,5169,2025-12-31 10:50:55,2026-01-26 09:50:13,1,sar_filed,True,2026-01-05 16:18:39,layering,Ashley Phillips,2709
+251,6182,2025-12-31 11:08:38,2026-02-02 12:49:03,1,sar_filed,True,2026-01-07 09:49:47,account_takeover,Ross Nowak,2720
+252,8007,2025-12-31 16:21:57,2026-02-18 15:03:00,1,sar_filed,True,2026-01-05 16:02:21,layering,Ashley Phillips,2704
+253,5493,2026-01-05 13:49:52,2026-01-07 09:41:04,1,closed_no_action,False,,,Ashley Phillips,2721
+254,554,2026-01-05 15:05:08,2026-01-13 10:39:34,1,closed_no_action,False,,,Ashley Phillips,2827
+255,6382,2026-01-05 17:30:53,2026-01-20 14:55:24,1,sar_filed,True,2026-01-13 17:13:09,,Ashley Phillips,2653
+256,4379,2026-01-06 08:53:45,2026-02-09 14:21:50,1,sar_filed,True,2026-01-13 09:05:17,,Sakura Lin,2751
+257,797,2026-01-06 09:30:38,2026-01-22 16:07:37,1,closed_no_action,False,,,Ross Nowak,2808
+258,737,2026-01-06 10:47:11,2026-01-15 11:57:46,1,closed_no_action,False,,,Sakura Lin,2670
+259,3013,2026-01-06 13:47:13,2026-01-19 13:26:50,1,sar_filed,True,2026-01-14 12:46:05,,Ross Nowak,2733
+260,5582,2026-01-06 15:40:01,2026-01-28 11:48:34,1,closed_no_action,False,,,Sakura Lin,2943
+261,3142,2026-01-07 10:51:51,2026-01-14 16:08:06,1,closed_no_action,False,,,Sakura Lin,2663
+262,7368,2026-01-07 16:42:21,2026-01-19 08:37:21,1,closed_no_action,False,,,Ashley Phillips,2648
+263,1962,2026-01-08 10:21:50,2026-01-26 09:18:34,1,covered_by_earlier_sar,False,,,Ashley Phillips,2855
+264,292,2026-01-08 13:55:23,2026-01-26 10:17:31,1,closed_no_action,False,,,Sakura Lin,3018
+265,4315,2026-01-08 14:24:38,2026-01-13 12:47:25,1,closed_no_action,False,,,Ashley Phillips,2811
+266,3169,2026-01-08 17:44:49,2026-01-21 12:40:05,1,closed_no_action,False,,,Ashley Phillips,2739
+267,778,2026-01-09 17:11:21,2026-01-12 11:31:31,1,closed_no_action,False,,,Sakura Lin,2814
+268,717,2026-01-12 09:27:39,2026-01-20 12:00:07,1,closed_no_action,False,,,Ross Nowak,2956
+269,333,2026-01-12 10:15:49,2026-01-27 10:29:00,1,sar_filed,True,2026-01-15 11:29:55,synthetic_identity,Ashley Phillips,3027
+270,1557,2026-01-12 10:16:58,2026-01-23 12:22:14,1,closed_no_action,False,,,Ross Nowak,2806
+271,3551,2026-01-13 12:00:37,2026-02-09 14:31:18,1,sar_filed,True,2026-01-19 12:49:15,account_takeover,Ashley Phillips,3033
+272,3015,2026-01-13 13:38:47,2026-02-03 09:50:55,1,sar_filed,True,2026-01-19 12:49:15,,Ross Nowak,2777
+273,1872,2026-01-13 14:44:29,2026-01-22 13:56:00,1,closed_no_action,False,,,Sakura Lin,2962
+274,5801,2026-01-13 14:47:29,2026-01-19 14:54:41,1,closed_no_action,False,,,Sakura Lin,2928
+275,1461,2026-01-13 16:54:20,2026-01-21 13:00:45,1,closed_no_action,False,,,Ross Nowak,3002
+276,7220,2026-01-13 17:55:46,2026-01-29 10:21:06,1,closed_no_action,False,,,Ross Nowak,2630
+277,3588,2026-01-14 10:50:45,2026-02-04 13:15:34,1,sar_filed,True,2026-01-19 15:22:14,,Sakura Lin,2750
+278,5706,2026-01-14 11:13:45,2026-01-19 17:58:56,1,closed_no_action,False,,,Sakura Lin,2837
+279,279,2026-01-14 13:54:18,2026-01-19 12:48:33,1,closed_no_action,False,,,Ashley Phillips,2858
+280,2139,2026-01-14 15:13:37,2026-01-20 13:23:50,1,closed_no_action,False,,,Ross Nowak,2961
+281,6082,2026-01-15 17:43:41,2026-01-20 09:13:22,1,closed_no_action,False,,,Ashley Phillips,2710
+282,4202,2026-01-16 09:56:42,2026-01-19 15:06:24,1,closed_no_action,False,,,Sakura Lin,2830
+283,3131,2026-01-16 11:35:55,2026-02-02 12:12:17,1,sar_filed,True,2026-01-21 09:12:59,layering,Ashley Phillips,2657
+284,4337,2026-01-16 14:48:24,2026-02-13 12:51:48,1,closed_no_action,False,,,Ashley Phillips,2903
+285,2189,2026-01-19 10:07:24,2026-02-19 17:22:04,1,escalated_no_sar,False,,,Ashley Phillips,2737
+286,5648,2026-01-20 08:19:10,2026-02-09 14:59:29,1,sar_filed,True,2026-01-27 14:45:20,,Ross Nowak,2669
+287,4096,2026-01-20 11:24:09,2026-01-26 13:47:24,1,closed_no_action,False,,,Ross Nowak,2930
+288,2300,2026-01-20 14:27:39,2026-01-29 09:01:45,1,closed_no_action,False,,,Ross Nowak,2677
+289,4187,2026-01-20 14:43:55,2026-01-28 13:35:17,1,closed_no_action,False,,,Sakura Lin,2847
+290,42,2026-01-20 17:52:51,2026-02-04 12:09:15,2,covered_by_earlier_sar,False,,,Sakura Lin,2782
+291,6427,2026-01-21 16:09:54,2026-02-11 11:08:18,1,sar_filed,True,2026-01-22 14:08:57,structuring,Ashley Phillips,3042
+292,2291,2026-01-22 10:31:21,2026-02-02 17:03:18,1,closed_no_action,False,,,Ashley Phillips,3017
+293,1331,2026-01-22 13:00:12,2026-01-28 14:23:32,1,closed_no_action,False,,,Sakura Lin,3032
+294,5537,2026-01-23 08:12:27,2026-02-09 08:06:27,1,closed_no_action,False,,,Ross Nowak,3053
+295,3590,2026-02-02 08:43:31,2026-02-05 15:38:33,2,closed_no_action,False,,,Ashley Phillips,3092
+296,382,2026-02-03 11:58:57,2026-03-16 11:52:49,1,sar_filed,True,2026-02-04 16:35:49,,Ashley Phillips,3272
+297,6477,2026-02-03 13:34:43,2026-02-16 08:23:58,1,closed_no_action,False,,,Sakura Lin,3155
+298,1717,2026-02-04 11:13:00,2026-02-11 08:00:40,1,closed_no_action,False,,,Ross Nowak,3276
+299,1247,2026-02-04 11:35:15,2026-02-10 14:29:45,1,closed_no_action,False,,,Sakura Lin,3332
+300,7504,2026-02-04 12:27:44,2026-02-09 15:24:03,1,closed_no_action,False,,,Ashley Phillips,3034
+301,4057,2026-02-05 14:03:19,2026-02-11 09:05:44,1,closed_no_action,False,,,Ashley Phillips,3125
+302,7741,2026-02-05 17:52:12,2026-02-09 13:57:17,1,closed_no_action,False,,,Ross Nowak,3096
+303,3901,2026-02-06 13:34:05,2026-03-30 14:19:35,2,sar_filed,True,2026-02-13 12:02:46,trade_based,Sakura Lin,3128
+304,5543,2026-02-06 17:04:08,2026-02-12 08:28:05,1,closed_no_action,False,,,Ross Nowak,3314
+305,530,2026-02-06 17:08:00,2026-02-16 08:27:09,1,closed_no_action,False,,,Sakura Lin,3083
+306,2534,2026-02-09 13:51:26,2026-02-25 12:06:31,1,sar_filed,True,2026-02-17 16:40:52,cash_commingling,Ross Nowak,3255
+307,8171,2026-02-09 14:01:51,2026-02-19 15:04:45,1,closed_no_action,False,,,Sakura Lin,3319
+308,3392,2026-02-09 15:17:52,2026-02-13 13:41:38,1,closed_no_action,False,,,Sakura Lin,3113
+309,6847,2026-02-10 16:11:25,2026-02-17 11:55:59,1,closed_no_action,False,,,Ashley Phillips,3259
+310,7914,2026-02-11 10:47:00,2026-02-16 16:35:19,1,closed_no_action,False,,,Ashley Phillips,3166
+311,8070,2026-02-11 15:24:16,2026-02-27 10:29:00,1,sar_filed,True,2026-02-16 08:27:54,trade_based,Sakura Lin,3153
+312,3921,2026-02-11 15:41:37,2026-02-25 14:16:19,1,escalated_no_sar,False,,,Ross Nowak,3247
+313,5130,2026-02-13 08:39:17,2026-02-19 17:19:12,1,closed_no_action,False,,,Ross Nowak,3290
+314,7518,2026-02-13 15:42:43,2026-02-18 12:23:22,1,closed_no_action,False,,,Ashley Phillips,3353
+315,4527,2026-02-13 17:51:41,2026-02-20 16:10:33,1,closed_no_action,False,,,Sakura Lin,3109
+316,662,2026-02-17 15:25:17,2026-02-24 12:52:40,1,closed_no_action,False,,,Sakura Lin,3289
+317,3669,2026-02-17 15:30:18,2026-02-23 09:46:54,1,closed_no_action,False,,,Sakura Lin,3295
+318,5894,2026-02-17 17:54:51,2026-02-24 15:08:11,1,closed_no_action,False,,,Ashley Phillips,3337
+319,1331,2026-02-18 10:17:27,2026-02-23 13:44:52,1,closed_no_action,False,,,Sakura Lin,3145
+320,2248,2026-02-18 13:13:00,2026-03-02 09:48:31,1,closed_no_action,False,,,Ross Nowak,3340
+321,8217,2026-02-19 09:09:40,2026-03-09 10:09:35,1,sar_filed,True,2026-02-23 15:16:13,layering,Sakura Lin,3426
+322,3877,2026-02-19 12:45:18,2026-03-16 08:24:32,1,sar_filed,True,2026-02-27 15:14:19,trade_based,Ross Nowak,3413
+323,6354,2026-02-19 13:20:33,2026-03-17 08:55:00,2,sar_filed,True,2026-02-20 16:02:09,layering,Sakura Lin,3434
+324,757,2026-02-19 13:43:40,2026-02-23 08:48:43,1,closed_no_action,False,,,Ross Nowak,3440
+325,69,2026-02-20 16:02:49,2026-03-10 17:12:02,1,sar_filed,True,2026-03-02 14:58:13,card_testing,Sakura Lin,3452
+326,8451,2026-02-20 16:26:42,2026-03-23 14:03:34,1,sar_filed,True,2026-02-25 11:17:27,card_testing,Sakura Lin,3449
+327,3423,2026-02-23 14:48:22,2026-03-16 12:30:33,1,sar_filed,True,2026-02-25 09:27:40,card_testing,Ashley Phillips,3451
+328,4721,2026-02-23 14:50:36,2026-03-16 09:06:46,1,sar_filed,True,2026-03-02 08:46:44,card_testing,Ashley Phillips,3450
+329,7490,2026-02-24 08:09:46,2026-03-02 09:56:39,1,closed_no_action,False,,,Sakura Lin,3459
+330,5513,2026-02-24 14:45:46,2026-03-19 15:38:45,1,closed_no_action,False,,,Ashley Phillips,3455
+331,1035,2026-02-25 17:45:29,2026-03-02 12:07:43,1,closed_no_action,False,,,Ross Nowak,3466
+332,1420,2026-02-27 15:35:56,2026-03-16 12:48:18,1,closed_no_action,False,,,Ashley Phillips,3467
+333,5483,2026-02-27 16:49:15,2026-03-23 15:52:07,3,escalated_no_sar,False,,,Sakura Lin,3477
+334,1954,2026-03-02 10:29:47,2026-03-10 16:50:46,1,closed_no_action,False,,,Ross Nowak,3494
+335,1331,2026-03-02 15:18:54,2026-03-17 13:53:14,1,sar_filed,True,2026-03-09 13:01:27,round_tripping,Ashley Phillips,3649
+336,6001,2026-03-03 09:15:58,2026-03-23 12:09:54,1,closed_no_action,False,,,Sakura Lin,3533
+337,7967,2026-03-03 15:53:12,2026-03-16 11:49:10,1,closed_no_action,False,,,Ross Nowak,3483
+338,6030,2026-03-03 16:52:03,2026-03-09 08:00:33,1,closed_no_action,False,,,Sakura Lin,3624
+339,4237,2026-03-04 08:39:43,2026-03-23 13:00:16,1,closed_no_action,False,,,Ross Nowak,3539
+340,3198,2026-03-04 10:46:40,2026-03-19 11:39:49,1,closed_no_action,False,,,Ross Nowak,3511
+341,6473,2026-03-04 12:25:17,2026-03-10 13:15:09,1,closed_no_action,False,,,Ashley Phillips,3776
+342,5240,2026-03-04 16:24:21,2026-03-30 08:05:01,1,closed_no_action,False,,,Sakura Lin,3712
+343,574,2026-03-04 17:14:50,2026-03-09 08:08:24,1,closed_no_action,False,,,Ashley Phillips,3515
+344,3307,2026-03-04 18:09:28,2026-03-11 14:25:42,1,closed_no_action,False,,,Ashley Phillips,3680
+345,4110,2026-03-06 10:58:35,2026-03-13 10:51:59,1,closed_no_action,False,,,Ashley Phillips,3664
+346,4939,2026-03-06 11:11:20,2026-03-13 15:59:53,1,closed_no_action,False,,,Sakura Lin,3509
+347,7365,2026-03-06 11:25:40,2026-03-16 09:16:59,1,closed_no_action,False,,,Ashley Phillips,3625
+348,8421,2026-03-06 12:45:08,2026-04-06 08:05:22,1,sar_filed,True,2026-03-09 09:30:28,,Ashley Phillips,3639
+349,7807,2026-03-06 15:49:47,2026-03-30 13:04:55,1,sar_filed,True,2026-03-12 17:51:15,bust_out,Ross Nowak,3554
+350,4558,2026-03-09 13:29:42,2026-03-16 17:53:58,1,closed_no_action,False,,,Sakura Lin,3688
+351,7193,2026-03-09 16:06:23,2026-03-16 11:12:52,1,closed_no_action,False,,,Ashley Phillips,3496
+352,228,2026-03-10 13:35:21,2026-04-14 14:47:03,1,sar_filed,True,2026-03-12 15:17:16,bust_out,Sakura Lin,3610
+353,7280,2026-03-10 15:27:28,2026-03-31 14:54:48,1,sar_filed,True,2026-03-18 15:10:35,bust_out,Sakura Lin,3633
+354,3281,2026-03-11 10:35:19,2026-03-24 08:51:26,1,closed_no_action,False,,,Ashley Phillips,3672
+355,3262,2026-03-11 16:51:42,2026-03-24 11:51:35,1,closed_no_action,False,,,Ashley Phillips,3781
+356,3193,2026-03-12 15:29:08,2026-03-23 13:05:49,1,closed_no_action,False,,,Ashley Phillips,3519
+357,4178,2026-03-13 12:18:14,2026-03-18 11:56:07,1,closed_no_action,False,,,Ross Nowak,3516
+358,6997,2026-03-13 13:00:22,2026-04-02 14:33:05,1,sar_filed,True,2026-03-19 09:52:53,bust_out,Sakura Lin,3442
+359,7736,2026-03-13 14:42:09,2026-03-31 10:19:15,1,closed_no_action,False,,,Sakura Lin,3577
+360,5683,2026-03-16 08:19:50,2026-03-23 11:04:03,1,closed_no_action,False,,,Sakura Lin,3833
+361,4720,2026-03-16 13:58:27,2026-03-26 09:15:06,1,closed_no_action,False,,,Ashley Phillips,3581
+362,5823,2026-03-17 11:03:07,2026-05-18 12:59:17,1,sar_filed,True,2026-03-24 15:45:44,layering,Ross Nowak,3657
+363,202,2026-03-17 13:18:17,2026-03-23 17:23:13,1,closed_no_action,False,,,Ashley Phillips,3690
+364,1986,2026-03-17 15:17:44,2026-03-23 14:58:28,1,closed_no_action,False,,,Ross Nowak,3765
+365,4713,2026-03-17 15:54:45,2026-03-30 17:40:56,1,closed_no_action,False,,,Ross Nowak,3635
+366,8041,2026-03-17 16:03:51,2026-04-29 13:11:02,2,sar_filed,True,2026-03-18 17:14:51,round_tripping,Sakura Lin,3545
+367,615,2026-03-17 16:29:29,2026-04-01 09:35:27,1,sar_filed,True,2026-03-27 10:27:42,layering,Ross Nowak,3808
+368,2540,2026-03-18 09:45:53,2026-04-07 12:17:03,1,sar_filed,True,2026-03-23 09:20:47,layering,Ashley Phillips,3799
+369,4581,2026-03-18 11:25:44,2026-03-24 15:59:36,1,closed_no_action,False,,,Ross Nowak,3785
+370,201,2026-03-18 15:53:47,2026-04-21 09:27:39,2,sar_filed,True,2026-03-23 12:22:20,layering,Ashley Phillips,3800
+371,7881,2026-03-18 16:16:37,2026-04-07 08:20:49,1,sar_filed,True,2026-03-24 09:25:52,structuring,Ross Nowak,3835
+372,950,2026-03-18 17:15:50,2026-04-13 08:19:28,2,sar_filed,True,2026-03-24 09:50:29,crypto_offramp,Ross Nowak,3793
+373,4228,2026-03-19 11:11:59,2026-03-24 10:42:48,1,closed_no_action,False,,,Ashley Phillips,3836
+374,1263,2026-03-25 16:50:29,2026-04-06 12:21:21,2,closed_no_action,False,,,Sakura Lin,3861
+375,8445,2026-03-27 08:19:45,2026-04-20 16:24:25,1,sar_filed,True,2026-03-30 10:27:22,pep_flows,Sakura Lin,3871
+376,3361,2026-03-30 10:40:00,2026-04-14 11:18:44,1,sar_filed,True,2026-03-31 16:20:49,dormant_reactivation,Sakura Lin,3878
+377,1247,2026-04-02 11:12:44,2026-04-13 12:07:52,1,closed_no_action,False,,,Ross Nowak,4218
+378,5371,2026-04-02 15:04:03,2026-04-09 12:15:52,1,closed_no_action,False,,,Sakura Lin,4032
+379,8216,2026-04-02 15:08:00,2026-04-14 13:58:15,1,closed_no_action,False,,,Ashley Phillips,4225
+380,5483,2026-04-02 15:36:33,2026-04-23 12:43:00,1,sar_filed,True,2026-04-07 12:43:38,funnel_account,Ross Nowak,4248
+381,279,2026-04-02 16:30:14,2026-04-08 12:22:48,1,closed_no_action,False,,,Ross Nowak,4028
+382,982,2026-04-02 17:58:37,2026-04-09 16:04:32,1,closed_no_action,False,,,Ross Nowak,4162
+383,5801,2026-04-03 13:24:37,2026-05-04 13:51:21,2,sar_filed,True,2026-04-13 11:25:03,structuring,Sakura Lin,4095
+384,6477,2026-04-06 11:27:12,2026-04-10 16:21:08,1,closed_no_action,False,,,Ashley Phillips,4251
+385,8031,2026-04-06 13:51:50,2026-04-13 08:24:57,1,closed_no_action,False,,,Sakura Lin,4220
+386,6156,2026-04-06 13:52:35,2026-04-28 15:03:13,1,sar_filed,True,2026-04-08 09:55:37,cash_commingling,Ross Nowak,4281
+387,460,2026-04-07 10:01:14,2026-04-22 13:37:41,1,closed_no_action,False,,,Ross Nowak,4266
+388,1461,2026-04-07 11:33:56,2026-04-20 14:19:47,1,closed_no_action,False,,,Sakura Lin,4231
+389,3166,2026-04-08 15:08:52,2026-04-24 09:21:07,1,closed_no_action,False,,,Ross Nowak,4138
+390,2540,2026-04-09 15:05:37,2026-04-24 09:39:10,1,covered_by_earlier_sar,False,,,Ashley Phillips,4273
+391,2595,2026-04-09 15:57:39,2026-04-15 14:56:51,1,closed_no_action,False,,,Ross Nowak,4013
+392,523,2026-04-09 16:17:55,2026-04-21 16:34:55,1,closed_no_action,False,,,Ashley Phillips,4259
+393,1872,2026-04-10 13:07:18,2026-04-28 08:02:31,1,sar_filed,True,2026-04-13 10:30:07,,Sakura Lin,4265
+394,5615,2026-04-10 16:22:17,2026-04-27 11:37:23,1,sar_filed,True,2026-04-16 09:32:04,synthetic_identity,Ashley Phillips,3907
+395,3193,2026-04-13 11:37:06,2026-05-05 08:56:34,1,closed_no_action,False,,,Ashley Phillips,4017
+396,2762,2026-04-13 13:19:46,2026-05-11 13:48:33,1,sar_filed,True,2026-04-17 09:28:35,synthetic_identity,Ashley Phillips,4160
+397,5003,2026-04-13 13:30:18,2026-04-20 11:07:36,1,closed_no_action,False,,,Ashley Phillips,4149
+398,5448,2026-04-13 13:40:18,2026-05-04 12:48:24,1,sar_filed,True,2026-04-17 16:24:10,layering,Sakura Lin,4180
+399,7881,2026-04-13 16:06:09,2026-05-11 17:08:05,1,covered_by_earlier_sar,False,,,Sakura Lin,3954
+400,693,2026-04-13 16:17:36,2026-04-24 10:32:50,1,closed_no_action,False,,,Ashley Phillips,3927
+401,175,2026-04-13 17:47:27,2026-04-22 11:21:01,1,closed_no_action,False,,,Ross Nowak,4209
+402,756,2026-04-15 08:51:35,2026-05-08 13:51:04,1,sar_filed,True,2026-04-23 11:22:18,account_takeover,Sakura Lin,4343
+403,3156,2026-04-15 09:06:40,2026-05-11 09:39:57,1,sar_filed,True,2026-04-20 15:47:12,mule_funnel,Ashley Phillips,3957
+404,950,2026-04-15 09:10:41,2026-05-04 10:32:14,1,covered_by_earlier_sar,False,,,Ashley Phillips,4086
+405,955,2026-04-15 14:48:47,2026-04-22 15:25:22,1,closed_no_action,False,,,Ashley Phillips,3877
+406,6951,2026-04-15 16:37:09,2026-04-23 10:40:38,1,closed_no_action,False,,,Ross Nowak,4254
+407,5511,2026-04-15 17:16:36,2026-05-07 12:48:43,1,closed_no_action,False,,,Ashley Phillips,3998
+408,5069,2026-04-16 09:02:32,2026-04-27 08:22:02,1,closed_no_action,False,,,Ashley Phillips,4117
+409,6774,2026-04-16 12:13:01,2026-04-22 12:30:11,1,closed_no_action,False,,,Ashley Phillips,4206
+410,6424,2026-04-16 17:30:42,2026-04-27 09:07:29,1,closed_no_action,False,,,Ashley Phillips,3990
+411,4198,2026-04-16 17:33:07,2026-04-21 15:07:23,1,closed_no_action,False,,,Ashley Phillips,3959
+412,3844,2026-04-16 17:57:34,2026-04-27 09:43:42,1,closed_no_action,False,,,Sakura Lin,4050
+413,2458,2026-04-17 14:22:21,2026-06-01 08:44:04,1,sar_filed,True,2026-04-24 09:56:41,,Ross Nowak,3919
+414,4262,2026-04-17 15:09:57,2026-04-24 13:13:54,1,closed_no_action,False,,,Sakura Lin,4126
+415,5465,2026-04-17 16:48:42,2026-05-18 13:10:31,1,closed_no_action,False,,,Ashley Phillips,4215
+416,5062,2026-04-20 11:14:01,2026-05-01 16:48:31,1,closed_no_action,False,,,Ashley Phillips,4293
+417,3361,2026-04-20 13:11:04,2026-05-15 12:55:57,1,covered_by_earlier_sar,False,,,Ashley Phillips,3887
+418,1920,2026-04-20 13:41:48,2026-05-01 12:18:53,1,closed_no_action,False,,,Sakura Lin,3917
+419,4228,2026-04-20 16:45:11,2026-05-11 11:09:31,1,sar_filed,True,2026-04-22 11:01:02,pep_flows,Sakura Lin,4232
+420,4364,2026-04-21 09:30:45,2026-04-23 11:53:00,1,closed_no_action,False,,,Ross Nowak,3988
+421,3708,2026-04-21 17:15:31,2026-05-06 15:05:09,1,closed_no_action,False,,,Sakura Lin,3908
+422,448,2026-04-22 10:11:00,2026-05-18 10:31:57,2,sar_filed,True,2026-05-01 09:26:44,layering,Ashley Phillips,4318
+423,8655,2026-04-22 13:15:02,2026-05-05 08:11:00,1,sar_filed,True,2026-04-30 14:35:54,synthetic_identity,Sakura Lin,4334
+424,138,2026-04-23 09:39:34,2026-04-27 16:11:24,1,closed_no_action,False,,,Ashley Phillips,4329
+425,5521,2026-04-23 10:49:59,2026-05-01 11:32:57,1,closed_no_action,False,,,Ashley Phillips,4314
+426,5975,2026-04-23 11:51:39,2026-05-18 12:36:44,2,sar_filed,True,2026-04-27 15:48:04,structuring,Sakura Lin,4325
+427,5373,2026-04-23 13:51:45,2026-05-04 17:03:33,1,closed_no_action,False,,,Sakura Lin,4326
+428,1957,2026-04-23 17:00:58,2026-05-18 11:01:05,1,sar_filed,True,2026-04-29 13:53:53,app_scam,Ross Nowak,4348
+429,1701,2026-04-28 12:36:56,2026-05-13 15:06:02,1,escalated_no_sar,False,,,Ross Nowak,4363
+430,4132,2026-04-28 14:00:17,2026-05-25 16:23:52,1,sar_filed,True,2026-04-29 09:07:21,dormant_reactivation,Ashley Phillips,4362
+431,3533,2026-04-29 10:21:35,2026-05-04 14:58:17,1,closed_no_action,False,,,Sakura Lin,4389
+432,5654,2026-05-04 13:25:28,2026-05-11 13:35:13,1,closed_no_action,False,,,Ross Nowak,4368
+433,5249,2026-05-04 14:12:59,2026-05-11 14:35:11,1,closed_no_action,False,,,Ross Nowak,4498
+434,861,2026-05-04 16:37:37,2026-05-11 09:24:35,1,closed_no_action,False,,,Ashley Phillips,4456
+435,3772,2026-05-05 15:38:59,2026-05-11 08:04:06,1,closed_no_action,False,,,Ashley Phillips,4422
+436,4678,2026-05-05 15:57:12,2026-05-08 12:13:40,1,closed_no_action,False,,,Sakura Lin,4629
+437,8070,2026-05-06 11:04:29,2026-05-25 12:17:08,1,covered_by_earlier_sar,False,,,Ashley Phillips,4526
+438,8677,2026-05-06 11:23:56,2026-06-08 14:10:53,1,sar_filed,True,2026-05-11 09:07:23,round_tripping,Sakura Lin,4579
+439,7388,2026-05-07 12:33:05,2026-05-21 13:57:24,1,sar_filed,True,2026-05-13 13:31:28,,Ashley Phillips,4695
+440,5720,2026-05-07 12:58:03,2026-06-01 15:18:13,1,sar_filed,True,2026-05-08 12:24:45,crypto_offramp,Ashley Phillips,4628
+441,1263,2026-05-07 15:36:26,2026-05-25 17:42:59,1,sar_filed,True,2026-05-13 17:19:14,round_tripping,Ross Nowak,4565
+442,6114,2026-05-07 17:25:52,2026-06-01 16:05:45,1,sar_filed,True,2026-05-15 14:22:52,cash_commingling,Ross Nowak,4568
+443,1915,2026-05-08 11:28:52,2026-05-18 08:07:32,1,closed_no_action,False,,,Sakura Lin,4392
+444,2461,2026-05-08 12:15:21,2026-05-18 12:46:48,1,closed_no_action,False,,,Sakura Lin,4546
+445,3130,2026-05-08 15:20:42,2026-05-18 13:21:41,1,closed_no_action,False,,,Ashley Phillips,4578
+446,4262,2026-05-11 08:25:34,2026-05-18 09:48:47,1,closed_no_action,False,,,Sakura Lin,4403
+447,3977,2026-05-11 10:30:51,2026-06-01 15:25:06,1,sar_filed,True,2026-05-13 09:30:34,dormant_reactivation,Sakura Lin,4539
+448,5543,2026-05-11 16:41:21,2026-05-14 10:20:12,1,closed_no_action,False,,,Ross Nowak,4453
+449,3128,2026-05-12 09:56:14,2026-06-01 14:16:36,1,closed_no_action,False,,,Ross Nowak,4395
+450,6156,2026-05-12 12:06:39,2026-06-11 12:32:29,2,covered_by_earlier_sar,False,,,Ashley Phillips,4556
+451,6884,2026-05-14 09:32:23,2026-05-25 10:41:51,1,closed_no_action,False,,,Ashley Phillips,4496
+452,3193,2026-05-14 11:57:30,2026-05-18 11:39:40,1,closed_no_action,False,,,Ross Nowak,4522
+453,5192,2026-05-15 12:31:14,2026-06-01 10:07:53,1,closed_no_action,False,,,Ross Nowak,4486
+454,6382,2026-05-15 16:44:18,2026-06-01 09:29:59,1,closed_no_action,False,,,Ross Nowak,4428
+455,164,2026-05-18 13:17:07,2026-05-25 10:28:10,1,closed_no_action,False,,,Ashley Phillips,4702
+456,3809,2026-05-18 14:03:00,2026-06-01 15:03:33,1,closed_no_action,False,,,Ashley Phillips,4373
+457,5123,2026-05-18 17:55:06,2026-06-05 16:04:11,2,sar_filed,True,2026-05-20 17:43:49,crypto_offramp,Ashley Phillips,4706
+458,5923,2026-05-19 08:56:42,2026-06-05 15:26:18,1,closed_no_action,False,,,Ashley Phillips,4436
+459,1887,2026-05-19 11:16:25,2026-06-02 11:52:27,1,escalated_no_sar,False,,,Ashley Phillips,4701
+460,1901,2026-05-19 13:47:32,2026-05-25 16:46:46,1,closed_no_action,False,,,Ashley Phillips,4736
+461,7104,2026-05-19 16:23:01,2026-06-11 16:05:42,2,sar_filed,True,2026-05-25 10:50:55,dormant_reactivation,Ashley Phillips,4707
+462,5231,2026-05-19 17:26:12,2026-06-02 09:17:32,1,sar_filed,True,2026-05-25 17:23:09,mule_funnel,Sakura Lin,4717
+463,3058,2026-05-20 09:04:57,2026-06-11 08:01:28,1,sar_filed,True,2026-05-25 15:34:23,trade_based,Ashley Phillips,4733
+464,6522,2026-05-20 17:09:34,2026-06-22 16:09:25,1,escalated_no_sar,False,,,Ashley Phillips,4739
+465,6734,2026-05-21 09:53:47,2026-06-08 14:54:21,1,sar_filed,True,2026-05-25 12:17:11,app_scam,Sakura Lin,4743
+466,8427,2026-05-22 12:27:07,2026-06-10 11:34:08,1,sar_filed,True,2026-05-25 15:13:57,account_takeover,Ross Nowak,4751
+467,3696,2026-05-22 13:55:20,2026-06-01 09:02:29,1,closed_no_action,False,,,Ashley Phillips,4749
+468,4356,2026-05-25 16:23:16,2026-06-18 17:04:20,2,sar_filed,True,2026-06-01 15:45:49,mule_funnel,Ashley Phillips,4747
+469,3394,2026-06-01 11:03:00,2026-06-30 08:35:16,1,sar_filed,True,2026-06-03 17:28:19,mule_funnel,Ashley Phillips,4956
+470,4600,2026-06-01 14:28:28,2026-06-12 12:47:57,1,closed_no_action,False,,,Ashley Phillips,4896
+471,2919,2026-06-01 16:46:31,2026-06-29 10:16:02,1,sar_filed,True,2026-06-04 11:32:33,pep_flows,Ashley Phillips,4767
+472,5660,2026-06-02 14:36:59,2026-06-15 17:49:16,1,closed_no_action,False,,,Ashley Phillips,4882
+473,8535,2026-06-02 16:23:02,2026-06-10 17:51:42,1,closed_no_action,False,,,Ashley Phillips,5059
+474,5195,2026-06-03 08:54:05,2026-06-18 13:08:14,1,sar_filed,True,2026-06-09 13:18:55,bust_out,Sakura Lin,4745
+475,6831,2026-06-03 14:15:56,2026-06-22 12:58:53,1,sar_filed,True,2026-06-11 11:31:22,structuring,Ross Nowak,4782
+476,8678,2026-06-03 16:21:42,2026-06-15 09:33:04,1,closed_no_action,False,,,Sakura Lin,5119
+477,249,2026-06-04 11:14:07,2026-06-11 09:03:50,1,closed_no_action,False,,,Ashley Phillips,4971
+478,4664,2026-06-04 11:35:32,2026-06-08 11:16:50,1,closed_no_action,False,,,Ashley Phillips,4816
+479,5479,2026-06-04 17:55:02,2026-06-08 10:05:53,1,closed_no_action,False,,,Ross Nowak,5065
+480,1441,2026-06-05 11:23:41,2026-07-02 11:29:52,1,sar_filed,True,2026-06-11 16:46:59,layering,Ashley Phillips,4797
+481,5231,2026-06-05 12:32:27,2026-06-17 14:29:32,1,closed_no_action,False,,,Ross Nowak,5125
+482,5069,2026-06-05 13:59:59,2026-06-09 17:54:24,1,closed_no_action,False,,,Ashley Phillips,5029
+483,5157,2026-06-05 14:23:53,2026-07-02 17:11:07,1,sar_filed,True,2026-06-12 16:38:54,,Ashley Phillips,5010
+484,3310,2026-06-05 15:53:28,2026-06-22 17:15:18,1,sar_filed,True,2026-06-12 15:25:22,,Ross Nowak,5006
+485,7520,2026-06-08 10:18:12,2026-06-29 14:41:49,1,sar_filed,True,2026-06-11 14:14:11,mule_funnel,Ashley Phillips,4720
+486,4187,2026-06-08 11:18:15,2026-06-23 13:35:42,1,closed_no_action,False,,,Ashley Phillips,4996
+487,8137,2026-06-08 17:52:20,2026-07-10 13:57:38,1,sar_filed,True,2026-06-15 12:45:30,bust_out,Ashley Phillips,4809
+488,1027,2026-06-09 11:50:50,2026-07-14 12:01:12,2,sar_filed,True,2026-06-15 16:46:24,mule_funnel,Sakura Lin,5051
+489,4437,2026-06-09 14:19:56,2026-06-22 14:39:24,1,closed_no_action,False,,,Sakura Lin,4923
+490,6884,2026-06-09 15:19:00,2026-06-22 08:42:16,1,closed_no_action,False,,,Sakura Lin,4912
+491,292,2026-06-09 17:06:40,2026-06-19 17:48:39,1,closed_no_action,False,,,Ashley Phillips,5023
+492,1920,2026-06-10 08:33:42,2026-06-15 14:09:14,1,closed_no_action,False,,,Sakura Lin,4844
+493,8589,2026-06-11 12:02:45,2026-06-29 13:40:47,1,sar_filed,True,2026-06-18 17:15:06,mule_funnel,Ross Nowak,4758
+494,1384,2026-06-11 12:32:40,2026-06-24 15:07:05,1,closed_no_action,False,,,Sakura Lin,5204
+495,899,2026-06-11 13:13:49,2026-06-17 12:38:54,1,closed_no_action,False,,,Ross Nowak,4940
+496,6114,2026-06-11 14:19:52,2026-06-29 13:02:11,1,covered_by_earlier_sar,False,,,Ross Nowak,5111
+497,6734,2026-06-12 09:14:45,2026-07-06 10:46:02,3,covered_by_earlier_sar,False,,,Sakura Lin,5000
+498,7502,2026-06-12 16:28:17,2026-07-13 14:09:38,1,sar_filed,True,2026-06-22 14:50:06,synthetic_identity,Ashley Phillips,4858
+499,5528,2026-06-15 09:00:19,2026-06-29 11:17:48,1,sar_filed,True,2026-06-19 13:37:08,mule_funnel,Sakura Lin,4719
+500,6853,2026-06-15 10:39:22,2026-07-15 13:00:14,1,sar_filed,True,2026-06-22 11:39:37,account_takeover,Ashley Phillips,5211
+501,4038,2026-06-15 11:36:45,2026-06-23 17:50:57,1,closed_no_action,False,,,Ross Nowak,4865
+502,7326,2026-06-15 11:39:12,2026-06-19 08:04:21,1,closed_no_action,False,,,Ross Nowak,5100
+503,270,2026-06-15 11:55:44,2026-06-30 08:02:17,1,sar_filed,True,2026-06-22 09:23:07,app_scam,Ashley Phillips,4958
+504,507,2026-06-15 16:45:56,2026-06-24 10:24:21,1,closed_no_action,False,,,Ashley Phillips,5088
+505,3886,2026-06-15 17:06:43,2026-06-22 13:25:49,1,closed_no_action,False,,,Ross Nowak,4984
+506,718,2026-06-15 18:12:34,2026-07-09 14:42:27,1,sar_filed,True,2026-06-25 17:32:45,app_scam,Sakura Lin,4937
+507,3340,2026-06-17 08:15:28,2026-07-27 17:47:44,1,escalated_no_sar,False,,,Ross Nowak,4884
+508,6954,2026-06-17 09:26:38,2026-06-29 14:33:01,1,closed_no_action,False,,,Ashley Phillips,4779
+509,7302,2026-06-17 12:43:36,2026-07-21 08:27:11,1,sar_filed,True,2026-06-24 09:13:50,bust_out,Ashley Phillips,4834
+510,8663,2026-06-17 14:17:14,2026-07-10 15:34:00,1,sar_filed,True,2026-06-24 11:31:42,cash_commingling,Ashley Phillips,4818
+511,333,2026-06-17 15:14:57,2026-07-13 16:51:38,1,sar_filed,True,2026-06-19 09:51:48,synthetic_identity,Sakura Lin,5050
+512,7450,2026-06-18 11:34:11,2026-07-14 11:41:50,1,escalated_no_sar,False,,,Sakura Lin,5173
+513,1359,2026-06-18 15:09:26,2026-07-10 11:57:43,1,closed_no_action,False,,,Ashley Phillips,4770
+514,6001,2026-06-19 08:40:16,2026-07-06 13:43:23,1,closed_no_action,False,,,Ashley Phillips,4995
+515,7736,2026-06-19 09:27:07,2026-06-24 10:12:41,1,closed_no_action,False,,,Ross Nowak,4969
+516,559,2026-06-19 10:26:18,2026-07-20 13:25:52,1,escalated_no_sar,False,,,Sakura Lin,4853
+517,8267,2026-06-19 12:03:05,2026-06-29 15:00:14,1,closed_no_action,False,,,Ross Nowak,4866
+518,20,2026-06-19 14:52:08,2026-06-29 12:35:51,1,closed_no_action,False,,,Sakura Lin,4838
+519,4369,2026-06-19 15:36:13,2026-07-14 08:13:21,1,sar_filed,True,2026-06-25 13:58:03,bust_out,Sakura Lin,4755
+520,5654,2026-06-22 10:13:49,2026-07-09 17:22:11,2,sar_filed,True,2026-06-29 08:13:51,app_scam,Sakura Lin,4840
+521,2275,2026-06-22 11:16:59,2026-06-25 14:58:34,1,closed_no_action,False,,,Sakura Lin,5055
+522,4833,2026-06-22 12:58:54,2026-07-06 15:27:16,1,sar_filed,True,2026-06-30 13:03:11,synthetic_identity,Ashley Phillips,5012
+523,6486,2026-06-22 14:23:36,2026-07-20 12:37:34,1,sar_filed,True,2026-06-26 08:16:29,mule_funnel,Sakura Lin,5172
+524,8345,2026-06-22 16:54:27,2026-07-07 09:29:50,1,closed_no_action,False,,,Ashley Phillips,4824
+525,5123,2026-06-23 09:11:31,2026-07-10 17:54:00,1,covered_by_earlier_sar,False,,,Ross Nowak,5080
+526,2758,2026-06-24 12:27:16,2026-07-24 17:43:46,1,sar_filed,True,2026-06-29 12:23:12,cuckoo_smurfing,Ross Nowak,5191
+527,7639,2026-06-24 12:46:55,2026-08-03 08:53:36,2,sar_filed,True,2026-06-30 14:41:13,dormant_reactivation,Sakura Lin,5202
+528,4595,2026-06-24 13:47:46,2026-07-20 11:22:38,1,sar_filed,True,2026-06-26 10:37:02,pep_flows,Ross Nowak,5186
+529,5846,2026-06-26 16:36:55,2026-07-06 11:12:03,1,closed_no_action,False,,,Ashley Phillips,5238
+530,270,2026-07-01 17:39:40,2026-07-16 09:47:21,1,covered_by_earlier_sar,False,,,Sakura Lin,5297
+531,1774,2026-07-02 11:10:47,2026-07-13 11:20:58,1,closed_no_action,False,,,Ross Nowak,5515
+532,205,2026-07-02 12:49:36,2026-07-13 13:24:26,1,closed_no_action,False,,,Sakura Lin,5527
+533,20,2026-07-02 14:49:06,2026-07-08 14:59:02,1,closed_no_action,False,,,Ross Nowak,5285
+534,5372,2026-07-02 18:26:26,2026-07-13 10:51:41,1,closed_no_action,False,,,Ross Nowak,5586
+535,3733,2026-07-03 09:56:24,2026-07-17 17:39:27,1,closed_no_action,False,,,Sakura Lin,5539
+536,7714,2026-07-03 11:03:21,2026-07-10 12:33:59,1,closed_no_action,False,,,Sakura Lin,5327
+537,6013,2026-07-03 12:16:30,2026-07-23 10:41:26,1,closed_no_action,False,,,Ashley Phillips,5529
+538,1507,2026-07-03 16:59:40,2026-07-08 13:31:38,1,closed_no_action,False,,,Ashley Phillips,5399
+539,5307,2026-07-06 08:06:18,2026-07-27 11:56:26,1,sar_filed,True,2026-07-10 13:58:38,structuring,Sakura Lin,5595
+540,1954,2026-07-06 12:53:09,2026-07-13 15:53:12,1,closed_no_action,False,,,Ashley Phillips,5514
+541,8025,2026-07-07 08:42:16,2026-07-31 08:39:01,1,sar_filed,True,2026-07-14 17:18:56,app_scam,Ashley Phillips,5277
+542,6156,2026-07-08 13:37:39,2026-08-28 12:47:49,1,sar_filed,True,2026-07-15 09:46:57,cash_commingling,Sakura Lin,5460
+543,5608,2026-07-08 17:55:40,2026-08-03 14:08:53,1,sar_filed,True,2026-07-13 14:07:08,layering,Ashley Phillips,5577
+544,8419,2026-07-08 18:05:02,2026-07-24 13:46:29,1,closed_no_action,False,,,Ross Nowak,5353
+545,2384,2026-07-09 14:30:52,2026-07-20 12:50:54,1,closed_no_action,False,,,Ashley Phillips,5256
+546,5389,2026-07-09 14:31:42,2026-07-15 08:22:59,1,closed_no_action,False,,,Ashley Phillips,5438
+547,6070,2026-07-09 15:42:37,2026-07-15 15:50:28,1,closed_no_action,False,,,Ross Nowak,5564
+548,3772,2026-07-09 16:24:23,2026-07-13 09:01:36,1,closed_no_action,False,,,Ross Nowak,5240
+549,7513,2026-07-09 16:27:06,2026-07-22 14:47:22,1,sar_filed,True,2026-07-14 13:32:35,,Ashley Phillips,5507
+550,5511,2026-07-09 17:57:03,2026-07-16 10:05:55,1,closed_no_action,False,,,Ashley Phillips,5324
+551,6066,2026-07-10 09:34:29,2026-07-20 09:56:03,1,closed_no_action,False,,,Ashley Phillips,5453
+552,5218,2026-07-10 10:42:51,2026-08-12 16:11:56,1,sar_filed,True,2026-07-13 16:06:26,mule_funnel,Ross Nowak,5253
+553,6722,2026-07-10 11:09:02,2026-07-21 09:23:29,1,closed_no_action,False,,,Sakura Lin,5479
+554,5801,2026-07-13 09:11:13,2026-08-07 11:18:33,1,sar_filed,True,2026-07-20 11:18:45,structuring,Ross Nowak,5572
+555,3784,2026-07-13 12:42:42,2026-07-17 16:26:47,1,closed_no_action,False,,,Ross Nowak,5616
+556,5369,2026-07-13 14:31:13,2026-08-21 16:49:23,1,sar_filed,True,2026-07-20 15:31:20,bust_out,Ross Nowak,5544
+557,6604,2026-07-13 16:49:26,2026-07-16 11:42:59,1,closed_no_action,False,,,Sakura Lin,5317
+558,8115,2026-07-14 10:12:55,2026-07-23 13:02:39,1,closed_no_action,False,,,Ashley Phillips,5452
+559,1746,2026-07-14 14:54:48,2026-08-12 14:49:26,1,sar_filed,True,2026-07-21 10:13:34,,Sakura Lin,5251
+560,6610,2026-07-14 16:48:13,2026-07-31 09:39:37,1,closed_no_action,False,,,Ashley Phillips,5472
+561,2016,2026-07-15 08:22:27,2026-07-20 08:40:55,1,closed_no_action,False,,,Ashley Phillips,5368
+562,2248,2026-07-15 12:56:21,2026-08-17 10:51:07,1,closed_no_action,False,,,Ross Nowak,5601
+563,8898,2026-07-16 10:26:36,2026-07-27 13:47:05,1,closed_no_action,False,,,Ashley Phillips,5523
+564,2275,2026-07-16 13:05:33,2026-08-17 15:21:39,1,sar_filed,True,2026-07-20 15:20:09,dormant_reactivation,Ashley Phillips,5424
+565,7556,2026-07-16 13:21:23,2026-09-02 12:20:50,1,sar_filed,True,2026-07-20 13:24:28,layering,Ashley Phillips,5307
+566,4186,2026-07-16 14:01:04,2026-07-27 11:12:43,1,closed_no_action,False,,,Ross Nowak,5600
+567,6891,2026-07-16 14:37:00,2026-07-27 16:36:40,1,closed_no_action,False,,,Ross Nowak,5447
+568,3058,2026-07-16 17:31:16,2026-07-30 09:16:44,1,covered_by_earlier_sar,False,,,Sakura Lin,5492
+569,6114,2026-07-17 12:00:52,2026-07-28 14:22:48,1,covered_by_earlier_sar,False,,,Ashley Phillips,5494
+570,8586,2026-07-17 13:41:30,2026-07-30 09:44:03,1,closed_no_action,False,,,Ashley Phillips,5516
+571,6734,2026-07-20 10:14:53,2026-08-26 17:43:45,1,covered_by_earlier_sar,False,,,Ashley Phillips,5388
+572,2482,2026-07-20 11:03:41,2026-07-27 09:41:58,1,closed_no_action,False,,,Ashley Phillips,5398
+573,1870,2026-07-20 11:31:50,2026-07-27 17:54:33,2,closed_no_action,False,,,Ashley Phillips,5639
+574,6516,2026-07-20 15:31:41,2026-07-27 17:27:59,1,closed_no_action,False,,,Ashley Phillips,5646
+575,7029,2026-07-21 10:53:36,2026-07-27 15:33:02,2,closed_no_action,False,,,Ashley Phillips,5655
+576,4220,2026-07-21 13:26:37,2026-08-03 11:15:40,1,closed_no_action,False,,,Ashley Phillips,5665
+577,1116,2026-07-21 17:06:07,2026-07-29 10:04:35,1,closed_no_action,False,,,Ashley Phillips,5663
+578,321,2026-07-22 17:53:29,2026-07-28 08:35:08,1,closed_no_action,False,,,Sakura Lin,5671
+579,6672,2026-07-24 15:57:12,2026-09-07 15:31:30,2,sar_filed,True,2026-08-03 12:22:56,layering,Sakura Lin,5689
+580,3809,2026-07-27 11:51:03,2026-09-01 09:03:47,2,sar_filed,True,2026-07-29 14:43:13,layering,Sakura Lin,5691
+581,4719,2026-07-28 10:59:40,2026-08-11 14:08:45,2,closed_no_action,False,,,Sakura Lin,5698
+582,5520,2026-07-30 16:24:37,2026-08-24 17:10:54,2,sar_filed,True,2026-08-03 14:33:47,layering,Ross Nowak,5735
+583,5233,2026-08-03 09:41:09,2026-08-10 16:00:33,1,closed_no_action,False,,,Sakura Lin,6016
+584,9132,2026-08-03 12:52:17,2026-08-10 12:20:14,1,closed_no_action,False,,,Ashley Phillips,6188
+585,2368,2026-08-04 10:32:18,2026-08-12 17:28:20,1,closed_no_action,False,,,Ross Nowak,6008
+586,7137,2026-08-04 10:58:40,2026-08-26 10:45:55,1,sar_filed,True,2026-08-07 09:50:21,account_takeover,Ashley Phillips,6191
+587,7029,2026-08-04 11:26:28,2026-08-24 09:30:23,1,sar_filed,True,2026-08-13 17:54:02,app_scam,Ashley Phillips,5769
+588,2174,2026-08-05 08:11:23,2026-08-17 10:28:24,1,closed_no_action,False,,,Sakura Lin,6108
+589,1954,2026-08-05 08:49:37,2026-08-17 08:44:41,1,closed_no_action,False,,,Ashley Phillips,5962
+590,1451,2026-08-05 10:05:09,2026-08-11 10:23:28,1,closed_no_action,False,,,Ashley Phillips,5970
+591,9313,2026-08-05 12:31:20,2026-08-26 11:50:58,1,sar_filed,True,2026-08-10 16:58:48,trade_based,Ross Nowak,5958
+592,8719,2026-08-05 15:10:21,2026-09-07 15:21:22,1,sar_filed,True,2026-08-12 14:26:18,bust_out,Ashley Phillips,6118
+593,2731,2026-08-06 09:49:25,2026-08-19 16:27:48,1,closed_no_action,False,,,Ross Nowak,6079
+594,3340,2026-08-06 12:35:57,2026-08-19 13:29:58,1,closed_no_action,False,,,Ashley Phillips,6106
+595,1698,2026-08-06 13:25:02,2026-08-19 14:01:08,1,closed_no_action,False,,,Ross Nowak,6142
+596,4216,2026-08-06 15:25:03,2026-08-26 12:41:36,1,escalated_no_sar,False,,,Ross Nowak,5768
+597,1861,2026-08-06 15:28:22,2026-08-31 10:06:51,1,escalated_no_sar,False,,,Sakura Lin,5869
+598,606,2026-08-07 09:59:50,2026-08-31 12:38:01,1,sar_filed,True,2026-08-12 16:30:57,bust_out,Ashley Phillips,5743
+599,8806,2026-08-07 15:15:35,2026-09-02 16:05:15,2,sar_filed,True,2026-08-10 17:38:06,mule_funnel,Ross Nowak,6171
+600,7978,2026-08-07 17:53:18,2026-08-24 11:53:58,1,closed_no_action,False,,,Ashley Phillips,5896
+601,7422,2026-08-10 09:23:08,2026-08-20 16:58:35,1,escalated_no_sar,False,,,Sakura Lin,6034
+602,7940,2026-08-10 13:08:14,2026-09-01 14:45:28,1,sar_filed,True,2026-08-12 11:06:11,cuckoo_smurfing,Sakura Lin,5827
+603,1045,2026-08-10 13:40:45,2026-08-19 13:58:28,1,closed_no_action,False,,,Ross Nowak,6097
+604,8312,2026-08-11 10:03:59,2026-08-24 11:56:45,1,closed_no_action,False,,,Ashley Phillips,5717
+605,8735,2026-08-11 13:34:12,2026-09-07 14:21:48,1,sar_filed,True,2026-08-18 15:28:05,mule_funnel,Ashley Phillips,5755
+606,5648,2026-08-11 15:00:50,2026-08-19 09:49:35,1,closed_no_action,False,,,Sakura Lin,6052
+607,5654,2026-08-11 16:55:21,2026-09-14 14:52:53,1,covered_by_earlier_sar,False,,,Sakura Lin,5900
+608,5083,2026-08-12 08:35:47,2026-08-31 11:29:28,1,sar_filed,True,2026-08-18 12:17:28,structuring,Ashley Phillips,5766
+609,6907,2026-08-12 09:05:48,2026-09-01 10:51:09,1,closed_no_action,False,,,Sakura Lin,5941
+610,8514,2026-08-12 09:16:08,2026-08-24 14:32:57,1,sar_filed,True,2026-08-17 11:21:00,structuring,Ashley Phillips,5872
+611,7277,2026-08-12 09:53:49,2026-08-24 08:04:21,1,closed_no_action,False,,,Ross Nowak,5985
+612,8884,2026-08-12 16:19:09,2026-08-24 11:50:59,1,closed_no_action,False,,,Ashley Phillips,5977
+613,5505,2026-08-13 16:27:40,2026-09-02 08:36:52,1,sar_filed,True,2026-08-17 14:56:07,mule_funnel,Sakura Lin,5711
+614,4202,2026-08-17 15:25:18,2026-09-09 14:57:15,1,sar_filed,True,2026-08-24 10:34:15,,Ross Nowak,5938
+615,1962,2026-08-17 15:29:51,2026-09-07 14:02:22,1,closed_no_action,False,,,Ross Nowak,5712
+616,1523,2026-08-17 15:33:13,2026-08-26 16:23:31,1,closed_no_action,False,,,Ross Nowak,6086
+617,202,2026-08-18 16:43:06,2026-09-01 10:23:01,1,closed_no_action,False,,,Sakura Lin,5921
+618,736,2026-08-19 09:19:31,2026-09-18 09:41:58,1,sar_filed,True,2026-08-26 16:29:45,card_testing,Ashley Phillips,6247
+619,6641,2026-08-19 10:27:03,2026-09-14 10:36:30,1,sar_filed,True,2026-08-20 11:05:00,card_testing,Ross Nowak,6246
+620,42,2026-08-19 11:36:50,2026-09-09 16:13:01,1,sar_filed,True,2026-08-21 13:33:00,synthetic_identity,Sakura Lin,6027
+621,401,2026-08-19 11:50:40,2026-08-24 15:58:18,1,closed_no_action,False,,,Ross Nowak,5882
+622,1978,2026-08-19 13:16:22,2026-08-31 16:51:41,1,closed_no_action,False,,,Ross Nowak,6112
+623,5735,2026-08-19 16:16:15,2026-09-18 15:04:14,1,sar_filed,True,2026-08-21 17:59:53,card_testing,Sakura Lin,6244
+624,6604,2026-08-19 17:04:29,2026-09-04 13:45:51,1,sar_filed,True,2026-08-24 13:21:42,mule_funnel,Ashley Phillips,5861
+625,554,2026-08-20 13:20:23,2026-08-24 10:59:47,1,closed_no_action,False,,,Ross Nowak,6061
+626,5307,2026-08-20 15:40:22,2026-09-21 15:47:42,1,covered_by_earlier_sar,False,,,Sakura Lin,6070
+627,3880,2026-08-20 16:11:14,2026-08-24 08:30:39,1,closed_no_action,False,,,Ashley Phillips,5741
+628,6030,2026-08-20 17:11:57,2026-08-26 10:12:49,1,closed_no_action,False,,,Ashley Phillips,5966
+629,7967,2026-08-24 08:04:13,2026-08-31 12:46:27,1,closed_no_action,False,,,Ross Nowak,5723
+630,4176,2026-08-24 13:22:15,2026-09-16 08:48:41,1,closed_no_action,False,,,Ashley Phillips,6164
+631,1010,2026-08-24 14:07:35,2026-09-08 10:30:16,2,closed_no_action,False,,,Ross Nowak,6122
+632,1870,2026-08-24 15:30:25,2026-09-07 11:30:04,1,closed_no_action,False,,,Sakura Lin,5953
+633,1878,2026-08-26 08:58:16,2026-09-29 16:47:24,1,sar_filed,True,2026-08-28 10:44:51,app_scam,Sakura Lin,5943
+634,4976,2026-08-26 13:48:18,2026-08-31 17:13:52,1,closed_no_action,False,,,Sakura Lin,6198
+635,7736,2026-08-26 14:19:54,2026-08-31 11:09:37,1,closed_no_action,False,,,Ross Nowak,6089
+636,7155,2026-08-27 16:20:22,2026-09-02 16:29:50,1,closed_no_action,False,,,Ashley Phillips,6216
+637,2291,2026-08-28 09:36:06,2026-09-01 11:05:26,1,closed_no_action,False,,,Ashley Phillips,6219
+638,5451,2026-08-28 15:22:41,2026-09-07 13:50:20,1,closed_no_action,False,,,Ashley Phillips,6255
+639,8958,2026-08-28 17:00:04,2026-09-14 13:51:05,1,closed_no_action,False,,,Ashley Phillips,6217
+640,7123,2026-08-28 18:11:12,2026-10-15 16:54:41,2,sar_filed,True,2026-09-03 14:12:49,dormant_reactivation,Sakura Lin,6232
+641,8636,2026-08-31 10:09:22,2026-09-14 08:49:03,1,sar_filed,True,2026-09-07 15:03:31,funnel_account,Ross Nowak,6252
+642,7090,2026-08-31 15:43:00,2026-09-09 08:15:51,1,closed_no_action,False,,,Ashley Phillips,6294
+643,8070,2026-08-31 17:04:54,2026-10-12 16:18:08,2,sar_filed,True,2026-09-02 09:16:24,trade_based,Ashley Phillips,6231
+644,5997,2026-09-01 08:53:16,2026-10-14 16:08:31,1,sar_filed,True,2026-09-08 16:28:18,structuring,Ashley Phillips,6628
+645,8055,2026-09-01 11:19:08,2026-10-07 11:01:21,1,sar_filed,True,2026-09-11 08:25:03,synthetic_identity,Ashley Phillips,6541
+646,7108,2026-09-02 09:03:43,2026-09-09 09:50:15,1,closed_no_action,False,,,Ross Nowak,6632
+647,3475,2026-09-02 10:06:37,2026-10-16 13:07:58,1,sar_filed,True,2026-09-07 16:09:10,synthetic_identity,Sakura Lin,6238
+648,4936,2026-09-02 14:56:31,2026-10-01 14:50:29,1,sar_filed,True,2026-09-10 09:02:41,crypto_offramp,Ross Nowak,6479
+649,5372,2026-09-02 16:18:06,2026-09-07 17:33:20,1,closed_no_action,False,,,Ashley Phillips,6537
+650,8274,2026-09-03 08:35:09,2026-09-09 14:04:11,1,closed_no_action,False,,,Sakura Lin,6456
+651,7290,2026-09-03 16:58:03,2026-09-24 13:01:07,1,sar_filed,True,2026-09-08 10:05:46,synthetic_identity,Ross Nowak,6436
+652,8806,2026-09-03 17:10:08,2026-09-21 17:50:30,1,covered_by_earlier_sar,False,,,Ashley Phillips,6437
+653,820,2026-09-04 13:21:41,2026-10-06 11:56:08,1,sar_filed,True,2026-09-07 16:04:36,,Ross Nowak,6328
+654,6469,2026-09-04 17:45:49,2026-09-16 14:08:42,1,closed_no_action,False,,,Ashley Phillips,6349
+655,2579,2026-09-07 15:54:00,2026-09-28 12:14:20,1,sar_filed,True,2026-09-09 08:02:35,synthetic_identity,Sakura Lin,6512
+656,1451,2026-09-08 09:28:46,2026-09-18 10:21:20,1,closed_no_action,False,,,Ashley Phillips,6370
+657,7730,2026-09-08 12:05:36,2026-09-15 09:24:23,1,closed_no_action,False,,,Ashley Phillips,6330
+658,8102,2026-09-08 14:21:45,2026-09-14 16:05:30,1,closed_no_action,False,,,Sakura Lin,6340
+659,3043,2026-09-09 15:13:43,2026-09-17 13:30:03,1,closed_no_action,False,,,Ashley Phillips,6369
+660,8876,2026-09-09 15:19:14,2026-09-11 15:29:32,1,closed_no_action,False,,,Ashley Phillips,6467
+661,5198,2026-09-09 16:26:50,2026-09-16 16:26:04,1,closed_no_action,False,,,Sakura Lin,6307
+662,1986,2026-09-09 17:54:25,2026-09-15 11:24:18,1,closed_no_action,False,,,Ross Nowak,6305
+663,5451,2026-09-10 08:38:47,2026-10-05 10:15:11,1,sar_filed,True,2026-09-11 13:40:20,mule_funnel,Ross Nowak,6347
+664,205,2026-09-10 14:22:15,2026-10-02 15:20:07,1,closed_no_action,False,,,Sakura Lin,6557
+665,1941,2026-09-10 16:41:34,2026-09-28 12:39:50,1,sar_filed,True,2026-09-18 11:32:09,,Ashley Phillips,6374
+666,8569,2026-09-11 10:38:15,2026-09-28 17:27:20,1,sar_filed,True,2026-09-14 12:20:36,structuring,Ashley Phillips,6597
+667,5932,2026-09-11 14:43:45,2026-09-16 12:36:36,1,closed_no_action,False,,,Sakura Lin,6567
+668,982,2026-09-11 16:51:59,2026-09-21 13:41:06,1,closed_no_action,False,,,Ross Nowak,6532
+669,5425,2026-09-14 10:14:10,2026-09-21 12:03:10,1,closed_no_action,False,,,Ashley Phillips,6671
+670,8655,2026-09-14 12:22:46,2026-09-29 14:23:04,1,sar_filed,True,2026-09-15 11:23:50,synthetic_identity,Sakura Lin,6266
+671,5574,2026-09-14 15:29:10,2026-10-19 11:22:21,1,escalated_no_sar,False,,,Sakura Lin,6298
+672,9463,2026-09-15 09:24:12,2026-10-20 16:34:27,2,sar_filed,True,2026-09-17 14:51:11,trade_based,Ashley Phillips,6412
+673,4871,2026-09-15 10:13:28,2026-09-28 14:57:50,1,closed_no_action,False,,,Ashley Phillips,6425
+674,9228,2026-09-15 10:27:46,2026-09-21 15:48:15,1,closed_no_action,False,,,Ashley Phillips,6673
+675,1144,2026-09-15 12:44:19,2026-10-05 11:40:17,1,sar_filed,True,2026-09-21 13:27:55,bust_out,Ashley Phillips,6554
+676,6069,2026-09-16 15:07:47,2026-09-21 13:46:59,1,closed_no_action,False,,,Ashley Phillips,6535
+677,3114,2026-09-16 15:50:52,2026-09-21 17:28:33,1,closed_no_action,False,,,Ross Nowak,6638
+678,716,2026-09-17 12:20:29,2026-09-21 13:29:12,1,closed_no_action,False,,,Ashley Phillips,6589
+679,93,2026-09-17 12:44:12,2026-10-13 08:19:17,1,sar_filed,True,2026-09-21 14:43:05,mule_funnel,Ross Nowak,6487
+680,9244,2026-09-17 13:17:13,2026-09-24 10:35:24,1,closed_no_action,False,,,Sakura Lin,6473
+681,2042,2026-09-17 14:25:15,2026-10-06 16:10:47,1,sar_filed,True,2026-09-22 10:47:24,structuring,Sakura Lin,6311
+682,1872,2026-09-17 15:15:31,2026-09-21 15:49:27,1,closed_no_action,False,,,Ashley Phillips,6583
+683,2515,2026-09-18 16:50:49,2026-09-28 09:01:37,1,closed_no_action,False,,,Ross Nowak,6647
+684,720,2026-09-21 08:18:19,2026-10-12 13:14:19,1,sar_filed,True,2026-09-25 14:14:44,structuring,Ross Nowak,6670
+685,41,2026-09-21 12:39:36,2026-09-29 14:20:52,1,closed_no_action,False,,,Ashley Phillips,6651
+686,18,2026-09-21 13:55:25,2026-09-25 14:13:54,1,closed_no_action,False,,,Ross Nowak,6652
+687,9429,2026-09-21 14:22:00,2026-10-13 15:30:41,1,sar_filed,True,2026-09-22 13:30:29,structuring,Ross Nowak,6669
+688,5536,2026-09-22 11:55:54,2026-09-28 14:17:12,1,closed_no_action,False,,,Ross Nowak,6684
+689,443,2026-09-22 14:22:02,2026-10-12 09:33:02,2,sar_filed,True,2026-09-25 15:00:16,app_scam,Ashley Phillips,6688
+690,9402,2026-09-22 17:12:48,2026-10-15 16:29:41,1,sar_filed,True,2026-09-24 14:47:37,round_tripping,Ashley Phillips,6676
+691,321,2026-09-24 16:06:35,,1,open,True,2026-09-29 14:54:38,,Ashley Phillips,6704
+692,8422,2026-09-29 12:24:26,2026-10-05 17:04:32,1,closed_no_action,False,,,Ashley Phillips,6740
+693,6382,2026-10-01 12:35:22,2026-10-12 17:11:47,1,closed_no_action,False,,,Ross Nowak,6846
+694,6951,2026-10-01 13:02:58,2026-10-07 17:19:54,1,closed_no_action,False,,,Sakura Lin,6918
+695,68,2026-10-01 13:09:25,2026-10-20 10:16:48,1,sar_filed,True,2026-10-07 16:56:26,mule_funnel,Sakura Lin,6683
+696,5394,2026-10-01 14:57:25,2026-10-06 17:30:48,1,closed_no_action,False,,,Ashley Phillips,6824
+697,2407,2026-10-01 15:18:30,2026-10-19 08:29:03,1,sar_filed,True,2026-10-05 16:22:37,structuring,Sakura Lin,6941
+698,9432,2026-10-01 17:46:52,2026-10-05 11:32:47,1,closed_no_action,False,,,Ashley Phillips,6884
+699,8041,2026-10-01 17:52:32,2026-10-16 14:36:14,1,closed_no_action,False,,,Sakura Lin,6791
+700,8856,2026-10-02 12:02:21,2026-10-26 08:51:10,1,sar_filed,True,2026-10-08 11:57:21,,Ross Nowak,6912
+701,9239,2026-10-02 17:22:20,2026-10-19 15:28:53,1,closed_no_action,False,,,Ashley Phillips,6839
+702,8401,2026-10-05 09:49:59,2026-10-14 10:01:51,1,closed_no_action,False,,,Ross Nowak,6828
+703,6405,2026-10-05 13:05:45,,1,open,False,,,Ashley Phillips,6980
+704,3043,2026-10-05 14:56:56,2026-10-12 15:55:53,1,closed_no_action,False,,,Ashley Phillips,6827
+705,1461,2026-10-06 12:50:35,2026-10-13 16:22:01,1,closed_no_action,False,,,Ashley Phillips,7002
+706,1734,2026-10-07 10:15:49,2026-10-26 16:23:35,1,sar_filed,True,2026-10-08 17:28:33,app_scam,Ross Nowak,6789
+707,5612,2026-10-07 10:29:03,2026-10-22 17:22:39,1,closed_no_action,False,,,Ross Nowak,6935
+708,4600,2026-10-08 15:04:34,2026-10-13 17:22:59,1,closed_no_action,False,,,Sakura Lin,6818
+709,8876,2026-10-09 08:07:47,2026-10-15 17:58:35,1,closed_no_action,False,,,Sakura Lin,6781
+710,6225,2026-10-09 09:34:52,2026-10-15 13:41:15,1,closed_no_action,False,,,Sakura Lin,6883
+711,1698,2026-10-09 12:35:23,2026-10-19 16:58:26,1,closed_no_action,False,,,Sakura Lin,7047
+712,47,2026-10-09 13:02:28,2026-10-27 09:16:53,1,sar_filed,True,2026-10-13 12:45:11,app_scam,Ross Nowak,6891
+713,8569,2026-10-09 17:42:52,,1,open,False,,,Ross Nowak,7018
+714,8728,2026-10-12 08:42:43,2026-10-19 13:32:42,1,closed_no_action,False,,,Ross Nowak,6806
+715,4389,2026-10-12 13:49:36,2026-10-19 10:22:03,1,closed_no_action,False,,,Ross Nowak,6743
+716,3896,2026-10-12 13:50:34,2026-10-19 16:09:05,1,closed_no_action,False,,,Ashley Phillips,6894
+717,7602,2026-10-12 15:47:17,2026-10-26 10:43:02,1,closed_no_action,False,,,Ashley Phillips,6811
+718,2193,2026-10-12 17:37:31,2026-10-26 09:36:33,1,sar_filed,True,2026-10-14 10:37:26,mule_funnel,Sakura Lin,6761
+719,5138,2026-10-13 12:43:39,,1,open,False,,,Ashley Phillips,7015
+720,5709,2026-10-13 15:05:04,2026-10-22 12:16:27,1,closed_no_action,False,,,Ross Nowak,7050
+721,7967,2026-10-15 09:57:09,2026-10-20 09:33:45,1,closed_no_action,False,,,Ashley Phillips,6942
+722,6964,2026-10-15 11:03:03,2026-10-20 11:20:50,1,closed_no_action,False,,,Sakura Lin,6841
+723,3778,2026-10-15 13:07:06,,1,open,True,2026-10-22 11:35:58,,Sakura Lin,6746
+724,1950,2026-10-15 13:15:21,2026-10-26 11:56:12,1,sar_filed,True,2026-10-22 09:39:33,,Sakura Lin,6748
+725,6543,2026-10-15 14:45:21,,1,open,True,2026-10-20 15:02:37,structuring,Sakura Lin,6695
+726,9106,2026-10-16 10:58:34,,1,open,False,,,Ashley Phillips,6833
+727,379,2026-10-19 09:39:56,2026-10-26 10:01:46,1,closed_no_action,False,,,Ashley Phillips,6716
+728,989,2026-10-19 10:57:47,,1,open,True,2026-10-21 17:21:26,account_takeover,Ashley Phillips,7113
+729,5420,2026-10-19 11:14:01,2026-10-22 10:49:12,1,closed_no_action,False,,,Sakura Lin,7016
+730,3365,2026-10-19 14:01:59,2026-10-26 09:16:56,1,closed_no_action,False,,,Ashley Phillips,7021
+731,8059,2026-10-20 08:43:27,2026-10-23 14:50:52,1,closed_no_action,False,,,Ashley Phillips,6879
+732,5849,2026-10-20 09:00:42,2026-10-26 08:04:18,1,closed_no_action,False,,,Ross Nowak,7099
+733,9774,2026-10-20 09:39:24,,1,open,True,2026-10-27 12:29:55,app_scam,Ashley Phillips,7095
+734,8735,2026-10-20 12:50:57,,1,open,False,,,Ross Nowak,6902
+735,8805,2026-10-20 13:42:40,,1,open,False,,,Ross Nowak,6932
+736,9678,2026-10-21 08:14:20,,2,open,True,2026-10-27 13:17:35,crypto_offramp,Sakura Lin,7078
+737,611,2026-10-21 08:44:19,2026-10-27 11:40:23,1,closed_no_action,False,,,Sakura Lin,7105
+738,1702,2026-10-21 13:36:40,2026-10-27 13:56:20,1,closed_no_action,False,,,Sakura Lin,7117
+739,720,2026-10-22 10:36:59,,1,open,False,,,Sakura Lin,7108
+740,4789,2026-10-28 10:07:49,,1,open,False,,,Ross Nowak,7137
+741,4256,2026-10-29 17:20:40,,1,open,False,,,Ross Nowak,7140
+742,2978,2026-10-30 08:57:10,,1,open,False,,,Ashley Phillips,7142
