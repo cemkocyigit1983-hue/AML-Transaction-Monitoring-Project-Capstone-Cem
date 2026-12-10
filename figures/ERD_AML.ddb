@@ -1514,63 +1514,7 @@
       "color": "#808080"
     }
   ],
-  "notes": [
-    {
-      "id": 0,
-      "x": 150,
-      "y": -150,
-      "width": 680,
-      "height": 114,
-      "title": "AML transaction monitoring | aml_full_pack",
-      "content": "Six primary keys. Eight relationships are one-to-many (1 to 0..N). One customer has zero or one audit population row (1 to 0..1). The nine lines represent logical joins. MySQL declares no foreign-key constraints.",
-      "color": "#fcf7ac",
-      "locked": false
-    },
-    {
-      "id": 1,
-      "x": 2370,
-      "y": -150,
-      "width": 800,
-      "height": 90,
-      "title": "Alert and case references",
-      "content": "An alert references its trigger transaction and may name a different account. All 7,145 alerts matched the trigger customer; 1,650 differed on account. cases.first_alert_id identifies the first alert only.",
-      "color": "#fcf7ac",
-      "locked": false
-    },
-    {
-      "id": 2,
-      "x": 1640,
-      "y": 1390,
-      "width": 415,
-      "height": 138,
-      "title": "daily_transfer_activity",
-      "content": "Customer × transfer date. Aggregates approved incoming and outgoing transfers and wires across accounts. Sources: transactions and pandas_population.",
-      "color": "#fcf7ac",
-      "locked": false
-    },
-    {
-      "id": 3,
-      "x": 2325,
-      "y": 1390,
-      "width": 415,
-      "height": 138,
-      "title": "sender_baseline_30d",
-      "content": "Customer × qualifying date. Compares distinct known senders with the preceding 30 calendar days. Sources: daily activity, customers and accounts.",
-      "color": "#fcf7ac",
-      "locked": false
-    },
-    {
-      "id": 4,
-      "x": 3010,
-      "y": 1390,
-      "width": 415,
-      "height": 138,
-      "title": "next_day_outflow",
-      "content": "Customer × qualifying date with an observable next day. Compares next-day outgoing AED with incoming AED. Sources: sender_baseline_30d and daily_transfer_activity.",
-      "color": "#fcf7ac",
-      "locked": false
-    }
-  ],
+  "notes": [],
   "subjectAreas": [],
   "views": [],
   "database": "mysql",
