@@ -1,13 +1,11 @@
 {
-  "title": "AML transaction monitoring - MySQL ERD",
-  "database": "mysql",
   "tables": [
     {
       "id": 0,
       "name": "customers",
-      "x": 15,
-      "y": 480,
-      "width": 350,
+      "x": 150,
+      "y": 145,
+      "width": 410,
       "fields": [
         {
           "id": 0,
@@ -473,16 +471,16 @@
         }
       ],
       "indices": [],
-      "color": "#185774",
+      "color": "#175e7a",
       "comment": "",
       "locked": false
     },
     {
       "id": 1,
       "name": "accounts",
-      "x": 530,
-      "y": 215,
-      "width": 350,
+      "x": 900,
+      "y": 90,
+      "width": 410,
       "fields": [
         {
           "id": 0,
@@ -626,16 +624,16 @@
         }
       ],
       "indices": [],
-      "color": "#185774",
+      "color": "#175e7a",
       "comment": "",
       "locked": false
     },
     {
       "id": 2,
       "name": "transactions",
-      "x": 1020,
-      "y": 310,
-      "width": 350,
+      "x": 1640,
+      "y": 180,
+      "width": 410,
       "fields": [
         {
           "id": 0,
@@ -947,16 +945,16 @@
         }
       ],
       "indices": [],
-      "color": "#185774",
+      "color": "#175e7a",
       "comment": "",
       "locked": false
     },
     {
       "id": 3,
       "name": "alerts",
-      "x": 1510,
-      "y": 420,
-      "width": 350,
+      "x": 2370,
+      "y": 245,
+      "width": 410,
       "fields": [
         {
           "id": 0,
@@ -1137,16 +1135,16 @@
           ]
         }
       ],
-      "color": "#94512E",
+      "color": "#175e7a",
       "comment": "",
       "locked": false
     },
     {
       "id": 4,
       "name": "cases",
-      "x": 2000,
-      "y": 720,
-      "width": 350,
+      "x": 3050,
+      "y": 240,
+      "width": 410,
       "fields": [
         {
           "id": 0,
@@ -1304,16 +1302,16 @@
         }
       ],
       "indices": [],
-      "color": "#94512E",
+      "color": "#175e7a",
       "comment": "",
       "locked": false
     },
     {
       "id": 5,
       "name": "pandas_population",
-      "x": 530,
-      "y": 965,
-      "width": 350,
+      "x": 900,
+      "y": 795,
+      "width": 410,
       "fields": [
         {
           "id": 0,
@@ -1401,7 +1399,7 @@
         }
       ],
       "indices": [],
-      "color": "#29706A",
+      "color": "#175e7a",
       "comment": "",
       "locked": false
     }
@@ -1416,7 +1414,8 @@
       "name": "logical_accounts_customer_id",
       "cardinality": "many_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     },
     {
       "id": 1,
@@ -1427,7 +1426,8 @@
       "name": "logical_transactions_account_id",
       "cardinality": "many_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     },
     {
       "id": 2,
@@ -1438,7 +1438,8 @@
       "name": "logical_transactions_customer_id",
       "cardinality": "many_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     },
     {
       "id": 3,
@@ -1449,7 +1450,8 @@
       "name": "logical_alerts_customer_id",
       "cardinality": "many_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     },
     {
       "id": 4,
@@ -1460,7 +1462,8 @@
       "name": "logical_alerts_account_id",
       "cardinality": "many_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     },
     {
       "id": 5,
@@ -1471,7 +1474,8 @@
       "name": "logical_alerts_trigger_transaction_id",
       "cardinality": "many_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     },
     {
       "id": 6,
@@ -1482,7 +1486,8 @@
       "name": "logical_cases_customer_id",
       "cardinality": "many_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     },
     {
       "id": 7,
@@ -1493,7 +1498,8 @@
       "name": "logical_cases_first_alert_id",
       "cardinality": "many_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     },
     {
       "id": 8,
@@ -1504,69 +1510,69 @@
       "name": "logical_pandas_population_customer_id",
       "cardinality": "one_to_one",
       "updateConstraint": "No action",
-      "deleteConstraint": "No action"
+      "deleteConstraint": "No action",
+      "color": "#808080"
     }
   ],
   "notes": [
     {
       "id": 0,
-      "x": 15,
-      "y": 0,
-      "width": 660,
-      "height": 148,
+      "x": 150,
+      "y": -150,
+      "width": 680,
+      "height": 114,
       "title": "AML transaction monitoring | aml_full_pack",
       "content": "Six imported tables have declared primary keys. Lines show logical joins used in the audit. MySQL declares zero foreign keys. A customer can appear at most once in pandas_population.",
-      "color": "#D6EEEB",
+      "color": "#fcf7ac",
       "locked": false
     },
     {
       "id": 1,
-      "x": 1510,
-      "y": 130,
-      "width": 840,
-      "height": 155,
+      "x": 2370,
+      "y": -150,
+      "width": 800,
+      "height": 90,
       "title": "Alert and case references",
       "content": "An alert references its trigger transaction and may name a different account. All 7,145 alerts matched the trigger customer; 1,650 differed on account. cases.first_alert_id identifies the first alert only.",
-      "color": "#F6E7D7",
+      "color": "#fcf7ac",
       "locked": false
     },
     {
       "id": 2,
-      "x": 980,
-      "y": 1310,
-      "width": 395,
-      "height": 205,
+      "x": 1640,
+      "y": 1390,
+      "width": 415,
+      "height": 138,
       "title": "daily_transfer_activity",
-      "content": "Customer \u00d7 transfer date. Aggregates approved incoming and outgoing transfers and wires across accounts. Sources: transactions and pandas_population.",
-      "color": "#DAEEEB",
+      "content": "Customer × transfer date. Aggregates approved incoming and outgoing transfers and wires across accounts. Sources: transactions and pandas_population.",
+      "color": "#fcf7ac",
       "locked": false
     },
     {
       "id": 3,
-      "x": 1460,
-      "y": 1310,
-      "width": 395,
-      "height": 205,
+      "x": 2325,
+      "y": 1390,
+      "width": 415,
+      "height": 138,
       "title": "sender_baseline_30d",
-      "content": "Customer \u00d7 qualifying date. Compares distinct known senders with the preceding 30 calendar days. Sources: daily activity, customers and accounts.",
-      "color": "#DAEEEB",
+      "content": "Customer × qualifying date. Compares distinct known senders with the preceding 30 calendar days. Sources: daily activity, customers and accounts.",
+      "color": "#fcf7ac",
       "locked": false
     },
     {
       "id": 4,
-      "x": 1940,
-      "y": 1310,
-      "width": 395,
-      "height": 205,
+      "x": 3010,
+      "y": 1390,
+      "width": 415,
+      "height": 138,
       "title": "next_day_outflow",
-      "content": "Customer \u00d7 qualifying date with an observable next day. Compares next-day outgoing AED with incoming AED. Sources: sender_baseline_30d and daily_transfer_activity.",
-      "color": "#DAEEEB",
+      "content": "Customer × qualifying date with an observable next day. Compares next-day outgoing AED with incoming AED. Sources: sender_baseline_30d and daily_transfer_activity.",
+      "color": "#fcf7ac",
       "locked": false
     }
   ],
   "subjectAreas": [],
-  "types": [],
-  "enums": [],
   "views": [],
-  "sqlHeader": ""
+  "database": "mysql",
+  "title": "AML transaction monitoring — aml_full_pack"
 }
