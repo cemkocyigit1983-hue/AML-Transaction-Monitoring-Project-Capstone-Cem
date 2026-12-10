@@ -1522,7 +1522,7 @@
       "width": 680,
       "height": 114,
       "title": "AML transaction monitoring | aml_full_pack",
-      "content": "Six imported tables have declared primary keys. Lines show logical joins used in the audit. MySQL declares zero foreign keys. A customer can appear at most once in pandas_population.",
+      "content": "Six primary keys. Eight relationships are one-to-many (1 to 0..N). One customer has zero or one audit population row (1 to 0..1). The nine lines represent logical joins. MySQL declares no foreign-key constraints.",
       "color": "#fcf7ac",
       "locked": false
     },
