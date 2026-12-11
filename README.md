@@ -1,6 +1,6 @@
 # AML transaction monitoring audit
 
-**Do unusual transfer patterns help Internal Audit choose which unalerted customers to review?** This Ironhack Data Analytics Track B capstone tests a review rule on a simulated bank. A team with capacity for 10 extra reviews must decide whether to use the ranking and whether expanding to 50 adds value.
+**Do unusual transfer patterns help Internal Audit choose which unalerted customers to review?** For this Ironhack Data Analytics Track B capstone, I used simulated bank data to test how an audit team could spend 10 extra review slots. I also checked how many more customers with suspicious labels the team would find by reviewing 50.
 
 **Beyond the Alert** · [Follow the audit step by step](#project-walkthrough) · [Open the final presentation](slides/Presentation_Beyond_the_Alert_AML_Capstone_Project.pdf) · [Reproduce the analysis](#reproduce-the-analysis)
 
@@ -20,9 +20,9 @@ Of 7,423 active customers with no recorded alert during the review period, 74 ha
 | 10 | 0 | 0.100 | 90.5% |
 | 50 | 0 | 0.498 | 60.5% |
 
-**Recommendation.** Hold off on adopting this ranking to allocate additional reviews or using it to expand the shortlist from 10 customers to 50. The extra 40 reviews found zero additional labelled customers. Among the customers the rule could score, 18 had a mule-funnel transaction on one of their two flagged dates. All 18 ranked below the top 50. [Review outcomes](results/review_outcomes.csv)
+**Recommendation.** I recommend holding off on this ranking. Extending the shortlist from 10 customers to 50 would use 40 more review slots. None of those 40 customers had a suspicious transaction label. Among the customers the rule could score, 18 had a mule-funnel transaction on one of their two flagged dates. All 18 ranked below the top 50. [Review outcomes](results/review_outcomes.csv)
 
-Zero findings were also common under random selection. At a budget of 50, a random draw from the full audit population had a 60.5% chance of finding zero customers with a suspicious label. The observed result therefore gives little evidence about whether the ranking performs better or worse than random selection. [Random benchmark](results/random_benchmark.csv)
+Even at 50 reviews, a random sample from the full audit population had a 60.5% chance of finding nobody with a suspicious label. A result that common tells us little about whether the ranking helped. [Random benchmark](results/random_benchmark.csv)
 
 **Audit follow-up.** Review a sample of the 74 unalerted customers with suspicious labels to understand which transaction patterns the monitoring rules covered and why those events generated no alert. If that review suggests a revised ranking, freeze it and test it on fresh data before recommending a pilot.
 
@@ -31,7 +31,7 @@ Zero findings were also common under random selection. At a budget of 50, a rand
 - **Sender identification.** Sender IDs were missing on 68,243 of 940,132 incoming transfers. Those transfers contributed to the amounts, but missing IDs can affect both the daily count of distinct senders and the customer's 30-day baseline.
 - **Timing and funding.** A customer can fund the next day's outflows from an existing balance. The ratio alone cannot establish that the incoming funds moved back out. A different time window or different indicator weights could change the shortlist.
 - **Coverage.** Of the 7,423 eligible customers, 345 had no qualifying day with both indicators and could never enter either shortlist.
-- **Scope of the finding.** The outcomes are simulator labels. The evidence supports a review-capacity decision for this dataset at 10 and 50 reviews. It leaves open whether individual customers warranted investigation or how the rule would perform at other budgets.
+- **Scope of the finding.** I tested two review budgets, 10 and 50, using the simulator’s labels. Performance at other budgets is still an open question. A label alone cannot tell an auditor whether an individual customer warranted investigation.
 
 ## How the ranking works
 
@@ -49,15 +49,15 @@ Zero findings were also common under random selection. At a budget of 50, a rand
 
 A bank's transaction monitoring system raises alerts for staff to review. Internal Audit also needs a way to examine customers who never triggered one. If I had time to review only ten of those customers, whom would I choose? Would another forty reviews uncover anything the first ten missed?
 
-I tested a specific idea. An unusual rise in the number of people sending money to a customer, followed by money leaving the next day, might help prioritise a review. I defined success as finding more customers with a simulator-labelled suspicious transaction than I would expect from choosing the same number at random. The unit of review was a **customer**. Someone with three accounts would still use only one review slot.
+I looked for customers who received money from more senders than usual and then sent money out the next day. I defined success as finding more customers with a simulator-labelled suspicious transaction than I would expect from choosing the same number at random. The unit of review was a **customer**. Someone with three accounts would still use only one review slot.
 
 ### 2. Obtain the Misata data and establish what each file records
 
-I used the full Misata Studio AML monitoring pack. I kept the original CSVs and worked on separate copies. The five files followed the path from a customer to a possible investigation. There were **10,000 customers**, **17,282 accounts**, **7,180,878 transactions**, **7,145 alerts** and **742 cases**. The ledger records payments from 1 May 2025 through 30 October 2026. A transaction can trigger an alert, and a case identifies its first alert. A suspicious transaction label is a separate piece of information supplied by the simulator. I kept it out of the selection rule so that I could use it later to judge the result. [Source and download instructions](data/raw/README.md)
+I used the full Misata Studio AML monitoring pack. I kept the original CSVs and worked on separate copies. The five files contained 10,000 customers, 17,282 accounts, 7,180,878 transactions, 7,145 alerts and 742 cases. The ledger records payments from 1 May 2025 through 30 October 2026. A transaction can trigger an alert, and a case identifies its first alert. A suspicious transaction label is a separate piece of information supplied by the simulator. I kept it out of the selection rule so that I could use it later to judge the result. [Source and download instructions](data/raw/README.md)
 
 ### 3. Clean the five files in Python and reconcile them to the originals
 
-I built the cleaning notebook in the order the checks depended on each other. First I inspected the key and missing fields in each table. In the customer file I removed the entirely empty postal-code column and checked the coverage of personal and business fields by segment. In accounts I kept identifiers as text to preserve leading zeroes, checked ownership against the customer file and checked opening and closure dates. That gave me an account-to-customer lookup for verifying payments.
+I started the Python notebook by checking each table’s identifiers and looking for missing values. In the customer file I removed the entirely empty postal-code column and checked the coverage of personal and business fields by segment. In accounts I kept identifiers as text to preserve leading zeroes, checked ownership against the customer file and checked opening and closure dates. That gave me an account-to-customer lookup for verifying payments.
 
 I read the ledger in batches of 100,000 rows. A temporary SQLite table let me find duplicate transaction IDs even when two records fell in different batches. I standardised IDs, dates, amounts and flags, checked the customer against the account owner, and wrote a separate cleaned ledger with all 22 columns and every transaction status. I then read the saved file back. All 7,180,878 rows were present. For each month, approved credit and debit counts and AED amounts matched the original separately, down to the fils. Separate checks matter because an error in one direction could otherwise cancel an error in the other. [Cleaning notebook](notebooks/Data%20Cleaning%20AML%20TM.ipynb) · [Cleaned ledger instructions](data/clean/README.md)
 
@@ -73,7 +73,7 @@ For an independent check, I wrote a SQL query against the customer, transaction 
 
 ### 5. Turn the transfer pattern into two measurable indicators
 
-I wrote three SQL queries in sequence. Each query produced a table that the next one could use. I paired each with a Python notebook that connected to MySQL and checked what the query had produced.
+My first SQL query built the daily transfer table. The second calculated each customer’s usual sender count, and the third measured how much money went out the next day. After each query, I connected to MySQL from its companion Python notebook and checked the result.
 
 | Business question | What I built in SQL | How I checked it in Python |
 |---|---|---|
@@ -83,21 +83,21 @@ I wrote three SQL queries in sequence. Each query produced a table that the next
 
 ### 6. Explore who could be scored and what looked unusual
 
-Before ranking, I compared retail, small-business, private-banking and corporate customers in pandas. I used the median to describe a typical qualifying day and the 90th percentile to examine the upper end. Median next-day outflow was **0%** in retail and small business, **6.74%** in private banking and **34.36%** in corporate. The same outflow percentage can therefore look quite different across segments. These summaries count customer-days, so customers with more qualifying days contribute more observations.
+Before ranking, I compared retail, small-business, private-banking and corporate customers in pandas. I used the median to describe a typical qualifying day and the 90th percentile to examine the upper end. The median next-day outflow ratio was 0% for retail and small-business customers and 6.74% for private banking. For corporate customers it was 34.36%, about a third of the previous day’s incoming amount. These summaries count customer-days, so customers with more qualifying days contribute more observations.
 
-I also checked where the indicators were less reliable. Sender IDs were missing on **11.82%** of retail incoming transfers, compared with **3.24%** for corporate customers. Across all segments, **345 eligible customers** had no day with both indicators. I kept them in the full audit population when assessing the choice the team actually faced. [Segment analysis notebook](notebooks/Segment_Analysis.ipynb) · [Indicator distributions](results/segment_indicators.csv) · [Coverage and missing senders](results/segment_coverage.csv)
+I also checked where the indicators were less reliable. Sender IDs were missing on **11.82%** of retail incoming transfers, compared with **3.24%** for corporate customers. Across all segments, **345 eligible customers** had no day with both indicators. I included those customers in the random comparison because all 7,423 were eligible for review. [Segment analysis notebook](notebooks/Segment_Analysis.ipynb) · [Indicator distributions](results/segment_indicators.csv) · [Coverage and missing senders](results/segment_coverage.csv)
 
 ### 7. Freeze the shortlist before checking the answers
 
 In the ranking notebook I used SQL window functions to rank each qualifying day on the two unrounded indicators, weighted equally. I retained each customer's highest-scoring date. Ties went first to the earliest date within a customer, then to numeric customer ID between customers. Python converted the combined rank to a 0–100 score, verified one row per customer and marked the first 10 and first 50 from the same list. A higher score places a customer earlier in the review queue.
 
-I saved the order and dates and recorded a SHA-256 fingerprint of the file. The evaluation notebook checks that fingerprint before it reads any outcomes. This makes it possible to show that seeing the labels did not change who got reviewed or which dates counted. [Ranking notebook](notebooks/Freeze_Ranking.ipynb) · [Frozen ranking](data/individual_record_outputs/frozen_customer_ranking.csv)
+I saved the order and dates and recorded a SHA-256 fingerprint of the file. The evaluation notebook checks that fingerprint before it reads any outcomes. If the saved shortlist or its review dates change, the fingerprint no longer matches. [Ranking notebook](notebooks/Freeze_Ranking.ipynb) · [Frozen ranking](data/individual_record_outputs/frozen_customer_ranking.csv)
 
 ### 8. Test the shortlist against the labels and a random review
 
 I asked two questions for each selected customer. Did they have a labelled transaction **anywhere in the period**? Did one fall **on the selected day or the following day**? I counted customers once per outcome, even if they had several labelled transactions. I checked both the broad suspicious label and the more specific `mule_funnel` label. I reconciled all four counts for each of the 50 customers back to the original transaction CSV. The first 10 found zero labelled customers. Ranks 11–50 added another 40 reviews and found zero more. [Outcome notebook](notebooks/Simulator_Outcomes.ipynb) · [Review group results](results/review_outcomes.csv)
 
-To interpret that zero, I calculated the exact chance of choosing no labelled customers when drawing distinct customers at random. Only 74 of the 7,423 eligible customers had a suspicious label. A random selection would find none with a probability of **90.46% for 10 reviews** and **60.49% for 50**. That is why I recommend holding off on this ranking and examining a sample of the 74 unalerted, labelled customers before revising the rule. The Tableau overview shows the decision at either review budget. The customer drill-down lets a reviewer select a rank and inspect the daily behaviour that put that customer on the list. [Benchmark notebook](notebooks/Random_Benchmark.ipynb) · [Benchmark results](results/random_benchmark.csv) · [Dashboard instructions](#open-the-tableau-dashboard)
+To interpret that zero, I calculated the exact chance of choosing no labelled customers when drawing distinct customers at random. Only 74 of the 7,423 eligible customers had a suspicious label. A random selection would find none with a probability of **90.46% for 10 reviews** and **60.49% for 50**. My next audit step would be to sample those 74 customers and check why their transactions drew no alert. In Tableau, switch between 10 and 50 reviews to see the random benchmark change. Choose a review rank to see that customer’s daily sender counts and outgoing transfers. [Benchmark notebook](notebooks/Random_Benchmark.ipynb) · [Benchmark results](results/random_benchmark.csv) · [Dashboard instructions](#open-the-tableau-dashboard)
 
 ## Repository guide
 
@@ -144,4 +144,4 @@ On macOS or Linux, set the username with `export AML_MYSQL_USER="your_mysql_user
 
 **MySQL import at step 3.** A first-time build uses a fresh `aml_full_pack` schema. In Workbench, run `SELECT @@secure_file_priv;` to identify the server import folder. The import notebook accepts that folder, or `WIZARD` for the Workbench import wizard. Run the generated `00a_create_tables.sql`. For a folder import, copy the five cleaned CSVs and `audit_population.csv` to that folder, then run the generated `00b_load_csvs.sql`. For a wizard import, load each file into its corresponding empty table; `audit_population.csv` maps to `pandas_population`. Run `00c_check_import.sql` and check for six passes. With `aml_full_pack` selected, run [the population query](sql_scripts/01_audit_population.sql), then the generated `02_compare_ids.sql`. The ID comparison should pass with zero exceptions. The snapshot in `sql_scripts/` records the original Windows import settings. A completed database can be inspected with `SHOW TABLES FROM aml_full_pack;`.
 
-The notebooks write regenerated CSVs and charts locally under `notebooks/`. The frozen ranking check uses the fingerprint recorded in the original full-data run. A mismatch warrants checking the input pack, the sort order and CSV serialisation before examining labels.
+The notebooks write regenerated CSVs and charts locally under `notebooks/`. The frozen ranking check uses the fingerprint recorded in the original full-data run. If the fingerprint differs, check the input pack, the sort order and how the CSV was saved before looking at any labels.
