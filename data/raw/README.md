@@ -9,6 +9,6 @@
 
 ## Verify the input
 
-The original run found 7,180,878 rows, zero missing transaction IDs and zero duplicate transaction IDs across the full file. The ledger includes approved, declined and blocked transactions. The `is_suspicious` and `typology` fields are simulator labels used to evaluate the frozen customer ranking.
+I counted 7,180,878 rows in the full ledger. Every row had a transaction ID, and each ID appeared once. The ledger includes approved, declined and blocked transactions. The `is_suspicious` and `typology` fields are simulator labels used to evaluate the frozen customer ranking.
 
 [Generate the cleaned transaction file](../clean/README.md)
