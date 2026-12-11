@@ -4,7 +4,7 @@
 
 ## Open the Tableau dashboard
 
-1. Open the [Tableau workbook](dashboard/AML_Review_Dashboard.twbx) on GitHub, click **Download raw file** (the down arrow), and open the downloaded file in Tableau Public Desktop. The workbook includes its data.
+1. Open the [Tableau workbook](dashboard/AML_Review_Dashboard_with_Review_Ranks.twbx) on GitHub, click **Download raw file** (the down arrow), and open the downloaded file in Tableau Public Desktop. The workbook includes its data.
 2. Click the **Dashboard 1** tab at the bottom. Under **Reviews**, select **10** or **50** to compare the chance that a random sample finds zero customers with a suspicious transaction label.
 3. Click the **Customer drill-down** tab at the bottom. Open the **Review rank** dropdown above the charts and choose **Rank 01** through **Rank 50**. Day **0** is the flagged date and day **+1** is the following calendar day. Hover over the bars to see daily sender counts, the prior 30-day average and transfer amounts in AED.
 4. To see the scores and dates for all 50 ranks together, click the **Frozen shortlist** tab. Hover over a score to see the simulator outcome counts.
@@ -49,7 +49,7 @@ Zero findings were also common under random selection. At a budget of 50, a rand
 | [sql_scripts](sql_scripts/) | MySQL 8 schema, import scripts, population comparison and three analytical queries |
 | [Entity–relationship model (ERM, PDF)](figures/ERM_AML.pdf) | Business entities and their relationships |
 | [Entity–relationship diagram (ERD, PDF)](figures/ERD_AML.pdf) | Database tables, keys and joins |
-| [Interactive Tableau dashboard](dashboard/AML_Review_Dashboard.twbx) | Review outcomes, random benchmark and daily transfer history for each of the top 50 review ranks. [Opening instructions](#open-the-tableau-dashboard) |
+| [Interactive Tableau dashboard](dashboard/AML_Review_Dashboard_with_Review_Ranks.twbx) | Review outcomes, random benchmark and daily transfer history for each of the top 50 review ranks. [Opening instructions](#open-the-tableau-dashboard) |
 | [results](results/) and [figures](figures/) | Aggregated outputs from the verified full-data run |
 | [Audit conclusion](#audit-conclusion) and [limitations](#limitations) | Review decision, supporting evidence and proposed follow-up |
 
