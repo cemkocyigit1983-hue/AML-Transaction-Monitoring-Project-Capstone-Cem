@@ -42,6 +42,7 @@ Zero findings were also common under random selection. At a budget of 50, a rand
 | [sql_scripts](sql_scripts/) | MySQL 8 schema, import scripts, population comparison and three analytical queries |
 | [Entity–relationship model (ERM, PDF)](figures/ERM_AML.pdf) | Business entities and their relationships |
 | [Entity–relationship diagram (ERD, PDF)](figures/ERD_AML.pdf) | Database tables, keys and joins |
+| [Interactive Tableau dashboard](dashboard/AML_Review_Dashboard.twbx) | Download and open the workbook in Tableau Public Desktop. Select 10 or 50 under **Reviews** to see how often a random sample of that size would contain zero customers with a suspicious transaction label. |
 | [results](results/) and [figures](figures/) | Aggregated outputs from the verified full-data run |
 | [Audit conclusion](#audit-conclusion) and [limitations](#limitations) | Review decision, supporting evidence and proposed follow-up |
 
