@@ -2,6 +2,13 @@
 
 **Do unusual transfer patterns help Internal Audit choose which unalerted customers to review?** This Ironhack Data Analytics Track B capstone tests a review rule on a simulated bank. A team with capacity for 10 extra reviews must decide whether to use the ranking and whether expanding to 50 adds value.
 
+## Open the Tableau dashboard
+
+1. Open the [Tableau workbook](dashboard/AML_Review_Dashboard.twbx) on GitHub, click **Download raw file** (the down arrow), and open the downloaded file in Tableau Public Desktop. The workbook includes its data.
+2. Click the **Dashboard 1** tab at the bottom. Under **Reviews**, select **10** or **50** to compare the chance that a random sample finds zero customers with a suspicious transaction label.
+3. Click the **Customer drill-down** tab at the bottom. Open the **Review rank** dropdown above the charts and choose **Rank 01** through **Rank 50**. Day **0** is the flagged date and day **+1** is the following calendar day. Hover over the bars to see daily sender counts, the prior 30-day average and transfer amounts in AED.
+4. To see the scores and dates for all 50 ranks together, click the **Frozen shortlist** tab. Hover over a score to see the simulator outcome counts.
+
 ## Audit conclusion
 
 Of 7,423 active customers with no recorded alert during the review period, 74 had at least one simulator-labelled suspicious transaction, including 33 with a mule-funnel transaction. The rule could score 7,078 customers. The shortlist and review dates were frozen before the simulator labels were checked.
@@ -42,13 +49,13 @@ Zero findings were also common under random selection. At a budget of 50, a rand
 | [sql_scripts](sql_scripts/) | MySQL 8 schema, import scripts, population comparison and three analytical queries |
 | [Entity–relationship model (ERM, PDF)](figures/ERM_AML.pdf) | Business entities and their relationships |
 | [Entity–relationship diagram (ERD, PDF)](figures/ERD_AML.pdf) | Database tables, keys and joins |
-| [Interactive Tableau dashboard](dashboard/AML_Review_Dashboard.twbx) | Download and open the workbook in Tableau Public Desktop. Select 10 or 50 under **Reviews** to see how often a random sample of that size would contain zero customers with a suspicious transaction label. |
+| [Interactive Tableau dashboard](dashboard/AML_Review_Dashboard.twbx) | Review outcomes, random benchmark and daily transfer history for each of the top 50 review ranks. [Opening instructions](#open-the-tableau-dashboard) |
 | [results](results/) and [figures](figures/) | Aggregated outputs from the verified full-data run |
 | [Audit conclusion](#audit-conclusion) and [limitations](#limitations) | Review decision, supporting evidence and proposed follow-up |
 
 ## Reproduce the analysis
 
-**Data.** The analysis uses the full purchased AML monitoring pack, with transaction coverage from 1 May 2025 through 30 October 2026. Obtain the full dataset from [Misata Studio](https://www.misata.studio/datasets/premium/aml-monitoring). Extract `customers.csv`, `accounts.csv`, `transactions.csv`, `alerts.csv` and `cases.csv` into `notebooks/` on your computer. The free preview has different totals. Raw files, cleaned files and customer-level rankings stay local. The aggregate results and figures above can be reviewed directly.
+**Data.** The analysis uses the full purchased AML monitoring pack, with transaction coverage from 1 May 2025 through 30 October 2026. Obtain the full dataset from [Misata Studio](https://www.misata.studio/datasets/premium/aml-monitoring). Extract `customers.csv`, `accounts.csv`, `transactions.csv`, `alerts.csv` and `cases.csv` into `notebooks/` on your computer. The free preview has different totals. The Tableau workbook includes the aggregate results and daily measures for the top 50 review ranks. The source pack is needed to reproduce the analysis from the original transactions.
 
 **Environment.** Install uv and a local MySQL 8.x server with Workbench. From the repository root, the following commands start JupyterLab on Windows PowerShell. Substitute your local MySQL username. The notebooks prompt separately for its password.
 
