@@ -2,7 +2,7 @@
 
 **Do unusual transfer patterns help Internal Audit choose which unalerted customers to review?** This Ironhack Data Analytics Track B capstone tests a review rule on a simulated bank. A team with capacity for 10 extra reviews must decide whether to use the ranking and whether expanding to 50 adds value.
 
-**Beyond the Alert** · [Follow the audit step by step](#project-walkthrough) · [Open the final presentation](slides/Presentation_Beyond_the_Alert_AML_Capstone_Project.pptx) · [Reproduce the analysis](#reproduce-the-analysis)
+**Beyond the Alert** · [Follow the audit step by step](#project-walkthrough) · [Open the final presentation](slides/Presentation_Beyond_the_Alert_AML_Capstone_Project.pdf) · [Reproduce the analysis](#reproduce-the-analysis)
 
 ## Open the Tableau dashboard
 
@@ -109,7 +109,7 @@ To interpret that zero, I calculated the exact chance of choosing no labelled cu
 | [Entity–relationship diagram (ERD, PDF)](figures/ERD_AML.pdf) | Database tables, keys and joins |
 | [Interactive Tableau dashboard](dashboard/AML%20Review%20Dashboard%20Final.twbx) | Review outcomes, random benchmark and daily transfer history for each of the top 50 review ranks. [Opening instructions](#open-the-tableau-dashboard) |
 | [results](results/) and [figures](figures/) | Aggregated outputs from the verified full-data run |
-| [Final business presentation](slides/Presentation_Beyond_the_Alert_AML_Capstone_Project.pptx) | *Beyond the Alert* slide deck for the audit decision and its limitations |
+| [Final business presentation](slides/Presentation_Beyond_the_Alert_AML_Capstone_Project.pdf) | *Beyond the Alert* slide deck for the audit decision and its limitations |
 | [Raw data](data/raw/README.md), [clean data](data/clean/README.md) and [individual record outputs](data/individual_record_outputs/) | How to obtain the original ledger, regenerate its cleaned copy and inspect the records behind the published results |
 | [Audit conclusion](#audit-conclusion) and [limitations](#limitations) | Review decision, supporting evidence and proposed follow-up |
 
